@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T13:43:46.703245+00:00",
+  "checked_at": "2026-11-28T22:37:56.822259+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -52,7 +52,7 @@
     {
       "code": "NL",
       "name": "荷兰",
-      "active_count": 7,
+      "active_count": 8,
       "education_active_count": 0,
       "connected_sources": [
         "TED",
@@ -87,7 +87,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1222,
+      "scanned_notices": 1214,
       "accepted_notices": 22,
       "unsupported_schema_notices": 0
     },
@@ -101,7 +101,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 806,
+      "scanned_notices": 801,
       "accepted_notices": 3,
       "unsupported_schema_notices": 0
     },
@@ -128,7 +128,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 543,
+      "scanned_notices": 539,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0
     },
@@ -142,7 +142,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1002,
+      "scanned_notices": 995,
       "accepted_notices": 2,
       "unsupported_schema_notices": 0
     },
@@ -170,8 +170,8 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 294,
-      "accepted_notices": 2,
+      "scanned_notices": 286,
+      "accepted_notices": 1,
       "unsupported_schema_notices": 0
     },
     {
@@ -227,7 +227,7 @@
       "country": "CH",
       "enabled": true,
       "scope": "SIMAP 公开公告，覆盖申报的联邦／州／市项目；不含未公开采购",
-      "status": "connected",
+      "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
       "window_start": "2026-08-30",
       "search_terms": [
@@ -246,7 +246,12 @@
       "scanned_hits": 108,
       "unique_publications": 79,
       "accepted_notices": 32,
-      "detail_errors": [],
+      "detail_errors": [
+        {
+          "publication_id": "1fa2203a-610a-4a78-a1db-4d4e070d578c",
+          "error": "URLError"
+        }
+      ],
       "detail_time_budget_seconds": 600,
       "reuse": "遵循 SIMAP 使用条件；不保存联系人及投标文件"
     },
@@ -280,8 +285,8 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-08-30",
-      "scanned_notices": 7230,
-      "accepted_notices": 73,
+      "scanned_notices": 7253,
+      "accepted_notices": 75,
       "license": "CC0"
     },
     {
