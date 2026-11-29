@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-28T22:37:56.822259+00:00",
+  "scanned_at": "2026-11-29T13:50:38.021896+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -11,7 +11,7 @@
     },
     "TED": {
       "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261128 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261129 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
       "api_results": 51,
       "accepted": 23,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
@@ -30,8 +30,8 @@
         "2026-10",
         "2026-11"
       ],
-      "scanned_notices": 45810,
-      "accepted_notices": 267,
+      "scanned_notices": 46300,
+      "accepted_notices": 271,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
     },
@@ -99,7 +99,7 @@
         "automatisierung",
         "automation"
       ],
-      "window_start": "2026-08-30",
+      "window_start": "2026-08-31",
       "scanned_hits": 62,
       "unique_detail_pages": 15,
       "accepted_notices": 15,
@@ -109,16 +109,16 @@
     "TENDERNED": {
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-08-30",
-      "scanned_notices": 7253,
-      "accepted_notices": 75,
+      "window_start": "2026-08-31",
+      "scanned_notices": 7243,
+      "accepted_notices": 74,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
     },
     "SIMAP": {
       "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-08-30",
+      "window_start": "2026-08-31",
       "search_terms": [
         "robot",
         "cobot",
@@ -137,7 +137,7 @@
       "accepted_notices": 32,
       "detail_errors": [
         {
-          "publication_id": "1fa2203a-610a-4a78-a1db-4d4e070d578c",
+          "publication_id": "40b3a470-360f-4db4-89bc-6f07ae62a378",
           "error": "URLError"
         }
       ],
@@ -147,20 +147,20 @@
     }
   },
   "errors": [],
-  "new_items_fetched": 441,
-  "active_count": 87,
-  "history_count": 517,
-  "project_count": 432,
+  "new_items_fetched": 444,
+  "active_count": 91,
+  "history_count": 521,
+  "project_count": 436,
   "phase_counts": {
     "history": 314,
-    "active": 87,
+    "active": 91,
     "planned": 17,
     "unknown": 14
   },
-  "education_active_count": 28,
+  "education_active_count": 30,
   "feeds_enabled": 12,
   "country_counts": {
-    "DE": 70,
+    "DE": 74,
     "AT": 1,
     "CH": 6,
     "BE": 2,
