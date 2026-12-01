@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T16:17:51.901565+00:00",
+  "checked_at": "2026-12-01T07:21:51.656521+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -26,8 +26,8 @@
     {
       "code": "AT",
       "name": "奥地利",
-      "active_count": 1,
-      "education_active_count": 1,
+      "active_count": 0,
+      "education_active_count": 0,
       "connected_sources": [
         "TED",
         "USP"
@@ -87,8 +87,8 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1219,
-      "accepted_notices": 21,
+      "scanned_notices": 1224,
+      "accepted_notices": 20,
       "unsupported_schema_notices": 0
     },
     {
@@ -101,7 +101,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 800,
+      "scanned_notices": 797,
       "accepted_notices": 3,
       "unsupported_schema_notices": 0
     },
@@ -128,7 +128,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 537,
+      "scanned_notices": 527,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0
     },
@@ -142,7 +142,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 999,
+      "scanned_notices": 995,
       "accepted_notices": 2,
       "unsupported_schema_notices": 0
     },
@@ -187,8 +187,8 @@
       "enabled": true,
       "scope": "欧盟级公开公告；不能替代国家／地方未上报公告",
       "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261130 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
-      "api_results": 54,
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261201 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "api_results": 47,
       "accepted": 22,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
     },
@@ -201,11 +201,11 @@
       "status": "connected",
       "endpoint": "https://oeffentlichevergabe.de/api/notice-exports",
       "months": [
-        "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
-      "scanned_notices": 46777,
-      "accepted_notices": 273,
+      "scanned_notices": 22266,
+      "accepted_notices": 143,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
     },
@@ -229,7 +229,7 @@
       "scope": "SIMAP 公开公告，覆盖申报的联邦／州／市项目；不含未公开采购",
       "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-09-01",
+      "window_start": "2026-09-02",
       "search_terms": [
         "robot",
         "cobot",
@@ -245,18 +245,14 @@
       ],
       "scanned_hits": 108,
       "unique_publications": 79,
-      "accepted_notices": 30,
+      "accepted_notices": 32,
       "detail_errors": [
         {
-          "publication_id": "3fb4da60-b10d-42d9-be45-849b4946335f",
+          "publication_id": "3c864928-3a14-4d76-9df4-0f804c045857",
           "error": "URLError"
         },
         {
-          "publication_id": "041256ed-9d81-4da0-bffc-4d06ba19cc2a",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "b9f6fde2-feca-4452-accb-1e48a1667ea1",
+          "publication_id": "3b5f75f5-69fa-4241-a7aa-32af20e21617",
           "error": "URLError"
         },
         {
@@ -282,7 +278,7 @@
         "automatisierung",
         "automation"
       ],
-      "window_start": "2026-09-01",
+      "window_start": "2026-09-02",
       "scanned_hits": 63,
       "unique_detail_pages": 15,
       "accepted_notices": 15,
@@ -296,9 +292,9 @@
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购",
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-09-01",
-      "scanned_notices": 7268,
-      "accepted_notices": 75,
+      "window_start": "2026-09-02",
+      "scanned_notices": 7225,
+      "accepted_notices": 71,
       "license": "CC0"
     },
     {
