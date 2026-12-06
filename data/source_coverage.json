@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T14:00:13.580583+00:00",
+  "checked_at": "2026-12-06T22:58:57.647456+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -87,7 +87,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1169,
+      "scanned_notices": 1176,
       "accepted_notices": 20,
       "unsupported_schema_notices": 0
     },
@@ -101,7 +101,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 805,
+      "scanned_notices": 814,
       "accepted_notices": 3,
       "unsupported_schema_notices": 0
     },
@@ -128,7 +128,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 559,
+      "scanned_notices": 556,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0
     },
@@ -142,7 +142,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1004,
+      "scanned_notices": 1006,
       "accepted_notices": 2,
       "unsupported_schema_notices": 0
     },
@@ -170,7 +170,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 270,
+      "scanned_notices": 272,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0
     },
@@ -245,10 +245,26 @@
       ],
       "scanned_hits": 111,
       "unique_publications": 81,
-      "accepted_notices": 32,
+      "accepted_notices": 31,
       "detail_errors": [
         {
-          "publication_id": "7b63ad5d-5b1a-4323-beb2-5a33d3b367a3",
+          "publication_id": "041256ed-9d81-4da0-bffc-4d06ba19cc2a",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "0d109750-ea45-4590-b426-1daaa2dc2ca0",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "21c9dae0-ccde-4859-872a-396985e4f083",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "2d3100e2-16bd-4cc1-8622-a15faa9a0085",
           "error": "URLError"
         }
       ],
@@ -285,7 +301,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-07",
-      "scanned_notices": 7348,
+      "scanned_notices": 7366,
       "accepted_notices": 73,
       "license": "CC0"
     },
