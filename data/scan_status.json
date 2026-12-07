@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-06T22:58:57.647456+00:00",
+  "scanned_at": "2026-12-07T16:27:00.208560+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -9,19 +9,19 @@
       "status": "blocked",
       "note": "已识别公开站点搜索接口；匿名请求返回 HTTP 403，未使用凭证或绕过限制"
     },
-    "TED": {
-      "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261206 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
-      "api_results": 52,
-      "accepted": 21,
-      "endpoint": "https://api.ted.europa.eu/v3/notices/search"
-    },
     "DFG": {
       "status": "connected",
       "endpoint": "https://bieterportal.dfg.de/?l=1",
-      "scanned_rows": 12,
+      "scanned_rows": 11,
       "accepted_notices": 0,
       "note": "当前公开列表；发布时间如未公开则留空"
+    },
+    "TED": {
+      "status": "connected",
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261207 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "api_results": 53,
+      "accepted": 20,
+      "endpoint": "https://api.ted.europa.eu/v3/notices/search"
     },
     "BKMS": {
       "status": "connected",
@@ -30,8 +30,8 @@
         "2026-11",
         "2026-12"
       ],
-      "scanned_notices": 27335,
-      "accepted_notices": 169,
+      "scanned_notices": 27935,
+      "accepted_notices": 171,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
     },
@@ -99,8 +99,8 @@
         "automatisierung",
         "automation"
       ],
-      "window_start": "2026-09-07",
-      "scanned_hits": 63,
+      "window_start": "2026-09-08",
+      "scanned_hits": 62,
       "unique_detail_pages": 15,
       "accepted_notices": 15,
       "detail_errors": [],
@@ -109,8 +109,8 @@
     "TENDERNED": {
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-09-07",
-      "scanned_notices": 7366,
+      "window_start": "2026-09-08",
+      "scanned_notices": 7368,
       "accepted_notices": 73,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
@@ -118,7 +118,7 @@
     "SIMAP": {
       "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-09-07",
+      "window_start": "2026-09-08",
       "search_terms": [
         "robot",
         "cobot",
@@ -132,28 +132,16 @@
         "automatisation",
         "automazione"
       ],
-      "scanned_hits": 111,
-      "unique_publications": 81,
-      "accepted_notices": 31,
+      "scanned_hits": 112,
+      "unique_publications": 82,
+      "accepted_notices": 32,
       "detail_errors": [
         {
-          "publication_id": "041256ed-9d81-4da0-bffc-4d06ba19cc2a",
+          "publication_id": "cff1f746-0df1-433e-afd2-2b4cbb2c41d3",
           "error": "URLError"
         },
         {
-          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "0d109750-ea45-4590-b426-1daaa2dc2ca0",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "21c9dae0-ccde-4859-872a-396985e4f083",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "2d3100e2-16bd-4cc1-8622-a15faa9a0085",
+          "publication_id": "b1f72088-9661-4174-bb8e-47acee9c5897",
           "error": "URLError"
         }
       ],
@@ -163,22 +151,22 @@
     }
   },
   "errors": [],
-  "new_items_fetched": 334,
-  "active_count": 90,
-  "history_count": 564,
-  "project_count": 465,
+  "new_items_fetched": 336,
+  "active_count": 85,
+  "history_count": 566,
+  "project_count": 467,
   "phase_counts": {
-    "history": 346,
-    "active": 90,
+    "history": 354,
+    "active": 85,
     "planned": 17,
-    "unknown": 12
+    "unknown": 11
   },
-  "education_active_count": 28,
+  "education_active_count": 27,
   "feeds_enabled": 12,
   "country_counts": {
-    "DE": 74,
-    "NL": 9,
+    "DE": 71,
+    "NL": 8,
     "CH": 5,
-    "BE": 2
+    "BE": 1
   }
 }
