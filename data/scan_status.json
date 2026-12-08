@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-07T16:27:00.208560+00:00",
+  "scanned_at": "2026-12-08T05:28:52.966757+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -18,9 +18,9 @@
     },
     "TED": {
       "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261207 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
-      "api_results": 53,
-      "accepted": 20,
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261208 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "api_results": 52,
+      "accepted": 22,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
     },
     "BKMS": {
@@ -30,7 +30,7 @@
         "2026-11",
         "2026-12"
       ],
-      "scanned_notices": 27935,
+      "scanned_notices": 28020,
       "accepted_notices": 171,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
@@ -38,7 +38,7 @@
     "DE_NRW": {
       "status": "connected",
       "endpoint": "https://www.evergabe.nrw.de/VMPSatellite/opendata?id=0bb4c8bc-514f-49bf-a490-d93103c377f0",
-      "scanned_notices": 1176,
+      "scanned_notices": 1182,
       "accepted_notices": 20,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -56,7 +56,7 @@
     "DE_BLB": {
       "status": "connected",
       "endpoint": "https://evergabe.blb.nrw.de/Vergabe/opendata?id=f33b7b4a-082d-4bbb-b176-d8b4ebf75a51",
-      "scanned_notices": 556,
+      "scanned_notices": 549,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -65,7 +65,7 @@
     "DE_WESTFALEN": {
       "status": "connected",
       "endpoint": "https://www.vergabe-westfalen.de/VMPSatellite/opendata?id=d5a5e23b-5059-4a2d-9c2f-409de53790f6",
-      "scanned_notices": 1006,
+      "scanned_notices": 997,
       "accepted_notices": 2,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -83,7 +83,7 @@
     "DE_AACHEN": {
       "status": "connected",
       "endpoint": "https://www.vergaben-wirtschaftsregion-aachen.de/VMPSatellite/opendata?id=1ec5f6d2-e483-4de9-9d24-6517b091abb1",
-      "scanned_notices": 272,
+      "scanned_notices": 277,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -99,26 +99,17 @@
         "automatisierung",
         "automation"
       ],
-      "window_start": "2026-09-08",
+      "window_start": "2026-09-09",
       "scanned_hits": 62,
       "unique_detail_pages": 15,
       "accepted_notices": 15,
       "detail_errors": [],
       "scope": "USP 公开汇总最近 90 天；以各发布单位申报内容为准，非未公开采购"
     },
-    "TENDERNED": {
-      "status": "connected",
-      "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-09-08",
-      "scanned_notices": 7368,
-      "accepted_notices": 73,
-      "license": "CC0",
-      "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
-    },
     "SIMAP": {
-      "status": "partial",
+      "status": "connected",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-09-08",
+      "window_start": "2026-09-09",
       "search_terms": [
         "robot",
         "cobot",
@@ -132,41 +123,41 @@
         "automatisation",
         "automazione"
       ],
-      "scanned_hits": 112,
-      "unique_publications": 82,
+      "scanned_hits": 114,
+      "unique_publications": 83,
       "accepted_notices": 32,
-      "detail_errors": [
-        {
-          "publication_id": "cff1f746-0df1-433e-afd2-2b4cbb2c41d3",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "b1f72088-9661-4174-bb8e-47acee9c5897",
-          "error": "URLError"
-        }
-      ],
+      "detail_errors": [],
       "scope": "SIMAP 公开公告，覆盖申报的联邦／州／市项目；不含未公开采购",
       "detail_time_budget_seconds": 600,
       "reuse": "遵循 SIMAP 使用条件；不保存联系人及投标文件"
+    },
+    "TENDERNED": {
+      "status": "connected",
+      "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
+      "window_start": "2026-09-09",
+      "scanned_notices": 7333,
+      "accepted_notices": 74,
+      "license": "CC0",
+      "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
     }
   },
   "errors": [],
-  "new_items_fetched": 336,
-  "active_count": 85,
-  "history_count": 566,
-  "project_count": 467,
+  "new_items_fetched": 339,
+  "active_count": 87,
+  "history_count": 570,
+  "project_count": 470,
   "phase_counts": {
     "history": 354,
-    "active": 85,
+    "active": 87,
     "planned": 17,
-    "unknown": 11
+    "unknown": 12
   },
   "education_active_count": 27,
   "feeds_enabled": 12,
   "country_counts": {
-    "DE": 71,
+    "DE": 72,
     "NL": 8,
     "CH": 5,
-    "BE": 1
+    "BE": 2
   }
 }
