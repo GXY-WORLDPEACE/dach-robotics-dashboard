@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T21:32:12.903572+00:00",
+  "checked_at": "2026-12-12T20:14:27.440575+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -38,7 +38,7 @@
     {
       "code": "CH",
       "name": "瑞士",
-      "active_count": 5,
+      "active_count": 4,
       "education_active_count": 2,
       "connected_sources": [
         "TED",
@@ -86,8 +86,8 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1168,
-      "accepted_notices": 18,
+      "scanned_notices": 1167,
+      "accepted_notices": 19,
       "unsupported_schema_notices": 0
     },
     {
@@ -100,7 +100,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 811,
+      "scanned_notices": 808,
       "accepted_notices": 3,
       "unsupported_schema_notices": 0
     },
@@ -184,8 +184,8 @@
       "enabled": true,
       "scope": "欧盟级公开公告；不能替代国家／地方未上报公告",
       "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261211 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
-      "api_results": 48,
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261212 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "api_results": 47,
       "accepted": 19,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
     },
@@ -201,8 +201,8 @@
         "2026-11",
         "2026-12"
       ],
-      "scanned_notices": 30108,
-      "accepted_notices": 181,
+      "scanned_notices": 30828,
+      "accepted_notices": 185,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
     },
@@ -224,9 +224,9 @@
       "country": "CH",
       "enabled": true,
       "scope": "SIMAP 公开公告，覆盖申报的联邦／州／市项目；不含未公开采购",
-      "status": "connected",
+      "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-09-12",
+      "window_start": "2026-09-13",
       "search_terms": [
         "robot",
         "cobot",
@@ -240,10 +240,31 @@
         "automatisation",
         "automazione"
       ],
-      "scanned_hits": 120,
-      "unique_publications": 86,
+      "scanned_hits": 119,
+      "unique_publications": 85,
       "accepted_notices": 33,
-      "detail_errors": [],
+      "detail_errors": [
+        {
+          "publication_id": "7db07ca0-cb6f-4209-87ac-b27d94e76cc5",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "5a26d836-aba6-41be-bd38-cfc26b6d83d8",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "a4fc0593-edc5-4d34-8e55-932324ff63ae",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "1b54a88a-6058-4663-9b85-75d7b772978c",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "01b4d86c-e365-444d-a219-3294ae17a511",
+          "error": "URLError"
+        }
+      ],
       "detail_time_budget_seconds": 600,
       "reuse": "遵循 SIMAP 使用条件；不保存联系人及投标文件"
     },
@@ -262,10 +283,10 @@
         "automatisierung",
         "automation"
       ],
-      "window_start": "2026-09-12",
-      "scanned_hits": 70,
-      "unique_detail_pages": 18,
-      "accepted_notices": 18,
+      "window_start": "2026-09-13",
+      "scanned_hits": 69,
+      "unique_detail_pages": 17,
+      "accepted_notices": 17,
       "detail_errors": []
     },
     {
@@ -276,8 +297,8 @@
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购",
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-09-12",
-      "scanned_notices": 7383,
+      "window_start": "2026-09-13",
+      "scanned_notices": 7385,
       "accepted_notices": 76,
       "license": "CC0"
     },

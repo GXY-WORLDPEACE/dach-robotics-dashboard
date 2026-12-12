@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-11T21:32:12.903572+00:00",
+  "scanned_at": "2026-12-12T20:14:27.440575+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -18,8 +18,8 @@
     },
     "TED": {
       "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261211 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
-      "api_results": 48,
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261212 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "api_results": 47,
       "accepted": 19,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
     },
@@ -30,16 +30,16 @@
         "2026-11",
         "2026-12"
       ],
-      "scanned_notices": 30108,
-      "accepted_notices": 181,
+      "scanned_notices": 30828,
+      "accepted_notices": 185,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
     },
     "DE_NRW": {
       "status": "connected",
       "endpoint": "https://www.evergabe.nrw.de/VMPSatellite/opendata?id=0bb4c8bc-514f-49bf-a490-d93103c377f0",
-      "scanned_notices": 1168,
-      "accepted_notices": 18,
+      "scanned_notices": 1167,
+      "accepted_notices": 19,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
@@ -47,7 +47,7 @@
     "DE_RUHR": {
       "status": "connected",
       "endpoint": "https://www.vergabe.metropoleruhr.de/VMPSatellite/opendata?id=4985b1a5-d2e8-4611-a4c6-20694a130bb3",
-      "scanned_notices": 811,
+      "scanned_notices": 808,
       "accepted_notices": 3,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -90,17 +90,30 @@
         "automatisierung",
         "automation"
       ],
-      "window_start": "2026-09-12",
-      "scanned_hits": 70,
-      "unique_detail_pages": 18,
-      "accepted_notices": 18,
+      "window_start": "2026-09-13",
+      "scanned_hits": 69,
+      "unique_detail_pages": 17,
+      "accepted_notices": 17,
       "detail_errors": [],
       "scope": "USP 公开汇总最近 90 天；以各发布单位申报内容为准，非未公开采购"
     },
-    "SIMAP": {
+    "TENDERNED": {
       "status": "connected",
+      "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
+      "window_start": "2026-09-13",
+      "scanned_notices": 7385,
+      "accepted_notices": 76,
+      "license": "CC0",
+      "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
+    },
+    "DE_AACHEN": {
+      "status": "error",
+      "note": "保留上次成功数据，可能陈旧"
+    },
+    "SIMAP": {
+      "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-09-12",
+      "window_start": "2026-09-13",
       "search_terms": [
         "robot",
         "cobot",
@@ -114,47 +127,55 @@
         "automatisation",
         "automazione"
       ],
-      "scanned_hits": 120,
-      "unique_publications": 86,
+      "scanned_hits": 119,
+      "unique_publications": 85,
       "accepted_notices": 33,
-      "detail_errors": [],
+      "detail_errors": [
+        {
+          "publication_id": "7db07ca0-cb6f-4209-87ac-b27d94e76cc5",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "5a26d836-aba6-41be-bd38-cfc26b6d83d8",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "a4fc0593-edc5-4d34-8e55-932324ff63ae",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "1b54a88a-6058-4663-9b85-75d7b772978c",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "01b4d86c-e365-444d-a219-3294ae17a511",
+          "error": "URLError"
+        }
+      ],
       "scope": "SIMAP 公开公告，覆盖申报的联邦／州／市项目；不含未公开采购",
       "detail_time_budget_seconds": 600,
       "reuse": "遵循 SIMAP 使用条件；不保存联系人及投标文件"
-    },
-    "TENDERNED": {
-      "status": "connected",
-      "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-09-12",
-      "scanned_notices": 7383,
-      "accepted_notices": 76,
-      "license": "CC0",
-      "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
-    },
-    "DE_AACHEN": {
-      "status": "error",
-      "note": "保留上次成功数据，可能陈旧"
     }
   },
   "errors": [
     "DE_AACHEN: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   ],
-  "new_items_fetched": 350,
-  "active_count": 77,
-  "history_count": 592,
-  "project_count": 486,
+  "new_items_fetched": 354,
+  "active_count": 76,
+  "history_count": 597,
+  "project_count": 487,
   "phase_counts": {
     "history": 379,
-    "active": 77,
+    "active": 76,
     "planned": 19,
-    "unknown": 11
+    "unknown": 13
   },
   "education_active_count": 23,
   "feeds_enabled": 11,
   "country_counts": {
     "DE": 61,
     "NL": 9,
-    "CH": 5,
+    "CH": 4,
     "BE": 1,
     "AT": 1
   }
