@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:48:27.300572+00:00",
+  "updated_at": "2026-12-16T15:41:09.116348+00:00",
   "tenders": [
     {
       "id": "BKMS:26106532:1",
@@ -207,7 +207,7 @@
       "last_seen": "2026-12-16",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "notice_id": "864646-2026",
       "procedure_id": "08dfca9a-afdc-47a0-bee2-c1fa75c60c98",
       "procurement_reference": "078/2026",
@@ -426,64 +426,6 @@
       "phase": "active"
     },
     {
-      "id": "BKMS:4f193de5-20d7-4e19-9312-e890de34a914:01",
-      "title": "Drahtbondautomat bzw. Drahtbondhalbautomat, - Ausführung als ein Tischgerät -",
-      "buyer": "Technische Universität Ilmenau, Dezernat Finanzen, Zentrale\nVergabestelle",
-      "country": "DE",
-      "region": null,
-      "description": "Lieferung und Inbetriebnahme eines flexibel einsetzbaren\nDrahtbondautomaten bzw. -halbautomaten als ein Tischgerät ausgeführt, der eine\npräzise, moderne und langfristig zukunftssichere Elektronikfertigung gewährleistet und\ndamit Forschung, Lehre sowie studentische Projekte nachhaltig unterstützt.",
-      "publication_date": "2026-11-12",
-      "deadline": "2026-12-16T09:29:00+01:00",
-      "budget_amount": null,
-      "budget_currency": null,
-      "source_url": "https://oeffentlichevergabe.de/ui/de/notices/4f193de5-20d7-4e19-9312-e890de34a914",
-      "priority": "P3",
-      "match_score": 20,
-      "matched_products": [],
-      "verification_status": "德国官方 Open Data；技术规格待复核",
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-12-16",
-      "status": "投标中",
-      "source": "BKMS",
-      "notice_id": "4f193de5-20d7-4e19-9312-e890de34a914",
-      "notice_version": "01",
-      "procedure_id": "5e60a9a7-fa8f-46c2-8a03-0f87fe7f0a41",
-      "procurement_reference": "TU-072/26-201-ZMN",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
-      "deadlines": [
-        "2026-12-16T09:29:00+01:00"
-      ],
-      "publication_timestamp": "2026-11-12T03:08:36Z",
-      "official_links": [
-        "https://www.evergabe-online.de/tenderdocuments.html?id=906305"
-      ],
-      "notice_stage": "notice",
-      "procedure_type": "open",
-      "form_type": "competition",
-      "deadline_source": "https://oeffentlichevergabe.de/ui/de/notices/4f193de5-20d7-4e19-9312-e890de34a914",
-      "budget_basis": "公告程序级预估金额；非单台设备预算",
-      "match_reasons": [
-        "仅涉及自动化，需先确认是否包含机器人采购"
-      ],
-      "institution_type": "university",
-      "institution_label": "高校／应用科技大学",
-      "education_research": true,
-      "institution_evidence": [
-        "采购机构关键词：Universität"
-      ],
-      "procurement_for_education": false,
-      "institution_relation": "采购机构名称匹配",
-      "lead_priority": "B",
-      "lead_reason": "存在教育科研／培训机构线索，需核实最终用户及机器人需求",
-      "related_notice_ids": [
-        "BKMS:4f193de5-20d7-4e19-9312-e890de34a914:01"
-      ],
-      "source_links": [
-        "https://oeffentlichevergabe.de/ui/de/notices/4f193de5-20d7-4e19-9312-e890de34a914"
-      ],
-      "phase": "active"
-    },
-    {
       "id": "DE_NRW:2f4550aa-bdf1-487f-bf8b-a8bba310bb50:01",
       "title": "Beschaffung eines Multimodalen REM-EDX- und Raman-basierten Geräts zur automatisierten Mineralanalyse",
       "buyer": "Universität Münster",
@@ -507,7 +449,7 @@
       "notice_version": "01",
       "procedure_id": "be1021fd-0754-4d7c-b98f-eabd6b4d9903",
       "procurement_reference": "2026_108_MK",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "deadlines": [
         "2026-12-18T12:00:00+01:00"
       ],
@@ -683,7 +625,7 @@
       "last_seen": "2026-12-16",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "notice_id": "828219-2026",
       "procedure_id": "360a583a-dca7-4e20-b0ef-8352fecefdcc",
       "procurement_reference": "MPG-MPL-260020",
@@ -741,7 +683,7 @@
       "last_seen": "2026-12-16",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "notice_id": "825718-2026",
       "procedure_id": "bf70e988-fc90-4632-a5f7-eaff74ff08f1",
       "procurement_reference": "PR1326786",
@@ -796,7 +738,7 @@
       "last_seen": "2026-12-16",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "notice_id": "854568-2026",
       "procedure_id": "be91dee3-34b9-4be9-a4b9-121dcf2ac1a2",
       "procurement_reference": "42/2600042901",
@@ -860,7 +802,7 @@
       "procedure_id": "TenderNed:628698",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/452448",
       "match_reasons": [
@@ -910,7 +852,7 @@
       "procedure_id": "SIMAP:ea51caf2-1653-4a1b-bd60-c429cfe6d49d",
       "procurement_reference": "47677",
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/ea51caf2-1653-4a1b-bd60-c429cfe6d49d",
       "match_reasons": [
@@ -959,7 +901,7 @@
       "last_seen": "2026-12-16",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "notice_id": "800961-2026",
       "procedure_id": "ea51caf2-1653-4a1b-bd60-c429cfe6d49d",
       "procurement_reference": null,
@@ -1079,7 +1021,7 @@
       "procedure_id": "432c4fbc-4bff-4349-8262-30584f65bfda",
       "procurement_reference": "WVL-3/26",
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [
         "https://gv.vergabeportal.at/Detail/263181?utm_campaign=bekanntmachung&utm_source=kd&utm_medium=referral",
         "https://www.wood-vision-lab.com/"
@@ -1164,66 +1106,6 @@
       ],
       "source_links": [
         "https://oeffentlichevergabe.de/ui/de/notices/acf59cc8-7323-4d34-b3ec-e97c45932d75"
-      ],
-      "phase": "active"
-    },
-    {
-      "id": "TED:851457-2026",
-      "title": "Belgien – Hydrografische Instrumente – Aankoop van Instrumentatie en uitrusting oceanografische moorings",
-      "buyer": "Vlaams Instituut voor de Zee",
-      "country": "BE",
-      "region": null,
-      "description": "Het Vlaams Instituut voor de Zee (VLIZ) onderzoekt de aankoop van Instrumentatie en uitrusting voor oceanografische moorings, die in staat is om op een vaste locatie in de oceaan langdurig en continu data over de dynamiek van de oceaan te verzamelen, onafhankelijk van onderzoeksschepen en complementair aan robots. Het systeem zal worden gebruikt in het kader van diverse Vlaamse, federale en internationale (EU)onderzoeksprojecten in de Noordzee, Atlantische oceaan en arctische oceaan.",
-      "publication_date": "2026-12-08",
-      "deadline": "2026-12-16T15:00:00+01:00",
-      "budget_amount": null,
-      "budget_currency": null,
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/851457-2026",
-      "priority": "P2",
-      "match_score": 55,
-      "matched_products": [
-        "DOBOT CR / CRA / E6 / ATOM（待确认）"
-      ],
-      "verification_status": "TED 官方公告；技术规格待复核",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "status": "投标中",
-      "source": "TED",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
-      "notice_id": "851457-2026",
-      "procedure_id": "6bbe045f-8c48-47c0-b497-640cc93b49bf",
-      "procurement_reference": "2026-041",
-      "notice_uuid": "11397be2-4efd-4310-9772-2d41154d9385",
-      "notice_stage": "notice",
-      "official_links": [
-        "https://www.publicprocurement.be/publication-workspaces/a01e4013-c962-44bd-a0f6-92dd065da4de/documents",
-        "https://www.publicprocurement.be/supplier/enterprises/0/tendering-workspaces/publication-workspace-detail/a01e4013-c962-44bd-a0f6-92dd065da4de/general"
-      ],
-      "deadlines": [
-        "2026-12-16T15:00:00+01:00"
-      ],
-      "budget_basis": "公告程序级预估金额；非单台设备预算",
-      "match_reasons": [
-        "明确涉及机器人，平台类型及技术规格待确认"
-      ],
-      "institution_type": "other",
-      "institution_label": "其他／待确认",
-      "education_research": false,
-      "institution_evidence": [],
-      "procurement_for_education": false,
-      "institution_relation": "未发现明确教育科研机构线索",
-      "lead_priority": "C",
-      "lead_reason": "暂未识别目标机构；不代表没有采购能力",
-      "source_unavailable": false,
-      "related_notice_ids": [
-        "TED:751797-2026",
-        "TED:818781-2026",
-        "TED:851457-2026"
-      ],
-      "source_links": [
-        "https://ted.europa.eu/en/notice/-/detail/751797-2026",
-        "https://ted.europa.eu/en/notice/-/detail/818781-2026",
-        "https://ted.europa.eu/en/notice/-/detail/851457-2026"
       ],
       "phase": "active"
     },
@@ -1429,7 +1311,7 @@
       "notice_version": "01",
       "procedure_id": "165b3927-9190-4f82-8f52-7ef3ea5ee612",
       "procurement_reference": "2026 Dez03 - 018",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "deadlines": [
         "2027-01-11T12:00:00+01:00"
       ],
@@ -1495,7 +1377,7 @@
       "procedure_id": "SIMAP:73d1963c-dcad-49fb-b792-5dbbcdc13450",
       "procurement_reference": "44979",
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/73d1963c-dcad-49fb-b792-5dbbcdc13450",
       "match_reasons": [
@@ -1548,7 +1430,7 @@
       "procedure_id": "TenderNed:625534",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/452384",
       "match_reasons": [
@@ -1708,7 +1590,7 @@
       "procedure_id": "TenderNed:618295",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/448214",
       "match_reasons": [
@@ -2203,7 +2085,7 @@
       "last_seen": "2026-12-16",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "notice_id": "820713-2026",
       "procedure_id": "606347bb-c999-49f8-b9b9-75cb32287fae",
       "procurement_reference": "SV-KWA-261125-003",
@@ -2260,7 +2142,7 @@
       "procedure_id": "TenderNed:621605",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/447180",
       "match_reasons": [
@@ -2646,7 +2528,7 @@
       "procedure_id": "TenderNed:599162",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/448853",
       "match_reasons": [
@@ -2746,7 +2628,7 @@
       "last_seen": "2026-12-16",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "notice_id": "872061-2026",
       "procedure_id": "973204d7-0a49-4f68-a6ad-a765e1b4c35d",
       "procurement_reference": "2026-ZVH-89",
@@ -2973,7 +2855,7 @@
       "procedure_id": "TenderNed:629871",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/452823",
       "match_reasons": [
@@ -3073,7 +2955,7 @@
       "last_seen": "2026-12-16",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "notice_id": "801191-2026",
       "procedure_id": "b83a3e72-69b0-4245-b28d-c3cc6786ae20",
       "procurement_reference": "S-BSB-ZV-2026-0003",
@@ -3242,7 +3124,7 @@
       "procedure_id": "SIMAP:04362e67-dc7b-4813-bc12-5f13236f57a4",
       "procurement_reference": "48337",
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/04362e67-dc7b-4813-bc12-5f13236f57a4",
       "match_reasons": [
@@ -3350,7 +3232,7 @@
       "procedure_id": "a9f25a2e-6fe6-4407-afec-d87ebb251022",
       "procurement_reference": "2026/39",
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [
         "https://pensionsversicherung.vemap.com/home/bekannt/anzeigen.html?annID=444",
         "https://pensionsversicherung.vemap.com",
@@ -3403,7 +3285,7 @@
       "procedure_id": "TenderNed:627699",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/451540",
       "match_reasons": [
@@ -3513,7 +3395,7 @@
       "procedure_id": "TenderNed:626313",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/452822",
       "match_reasons": [
@@ -3561,7 +3443,7 @@
       "procedure_id": "TenderNed:619682",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-16T00:48:27.300572+00:00",
+      "collected_at": "2026-12-16T15:41:09.116348+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/449884",
       "match_reasons": [
