@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:18:15.172808+00:00",
+  "updated_at": "2026-12-17T20:51:08.908416+00:00",
   "tenders": [
     {
       "id": "BKMS:25888308:1",
@@ -403,7 +403,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-16T13:00:00+01:00"
       ],
@@ -457,7 +457,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-19T23:59:00+01:00"
       ],
@@ -511,7 +511,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-20T12:00:00+01:00"
       ],
@@ -565,7 +565,7 @@
       "notice_version": "01",
       "procedure_id": "6d6c73b5-759f-4844-9cf5-86d04a8df85b",
       "procurement_reference": "UA02_2026_13N17830",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-02T23:59:00+01:00"
       ],
@@ -617,7 +617,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-09T10:00:00+01:00"
       ],
@@ -669,7 +669,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-14T10:00:00+01:00"
       ],
@@ -777,7 +777,7 @@
       "notice_version": "01",
       "procedure_id": "6e17eada-3ef1-41f6-add8-c9c668aeb29d",
       "procurement_reference": "22.2-0242/119-26 ZV",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T10:00:00+01:00"
       ],
@@ -831,7 +831,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T11:00:00+01:00"
       ],
@@ -885,7 +885,7 @@
       "notice_version": "01",
       "procedure_id": "4be315d1-32cf-44a6-8d55-8d6aa52a6c62",
       "procurement_reference": "PR1306239-2280-W",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T11:00:00+01:00"
       ],
@@ -939,7 +939,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-31T12:00:00+01:00"
       ],
@@ -987,7 +987,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "840787-2026",
       "procedure_id": "01a23196-9550-41fc-b244-f1215f068ee1",
       "procurement_reference": "O-6226-IPFMO",
@@ -1042,7 +1042,7 @@
       "procedure_id": "432c4fbc-4bff-4349-8262-30584f65bfda",
       "procurement_reference": "WVL-3/26",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://gv.vergabeportal.at/Detail/263181?utm_campaign=bekanntmachung&utm_source=kd&utm_medium=referral",
         "https://www.wood-vision-lab.com/"
@@ -1142,7 +1142,7 @@
       "procedure_id": null,
       "procurement_reference": "10042957",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -1190,7 +1190,7 @@
       "procedure_id": null,
       "procurement_reference": "10043331_1",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -1290,7 +1290,7 @@
       "procedure_id": null,
       "procurement_reference": "10043230",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -1338,7 +1338,7 @@
       "procedure_id": null,
       "procurement_reference": "10043303_1",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -1386,7 +1386,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-21T07:01:32Z",
       "official_links": [
@@ -1538,7 +1538,7 @@
       "procedure_id": "SIMAP:5066f730-8f28-427f-9f86-7307dfd403d8",
       "procurement_reference": "46981",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -1585,7 +1585,7 @@
       "procedure_id": "SIMAP:6fd78da5-22e9-4311-9925-c44b01c9c0e6",
       "procurement_reference": "29173",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -1632,7 +1632,7 @@
       "procedure_id": "SIMAP:dd99f300-c36f-4b20-8f37-46f033db96ee",
       "procurement_reference": "48767",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -1681,7 +1681,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-03T07:01:16Z",
       "official_links": [
@@ -1733,7 +1733,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-06T07:00:55Z",
       "official_links": [
@@ -1783,7 +1783,7 @@
       "procedure_id": null,
       "procurement_reference": "BVG00094555",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -1831,7 +1831,7 @@
       "procedure_id": "19fe514d-d5ea-406f-89f2-f4adb68c76d7",
       "procurement_reference": "EKF2026006715 - BE63205 - Antrag 1468/26",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://www.jku.at"
       ],
@@ -1932,7 +1932,7 @@
       "procedure_id": null,
       "procurement_reference": "57-26 HE",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -1980,7 +1980,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-21T07:01:30Z",
       "official_links": [
@@ -2030,7 +2030,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-20T19:00:06Z",
       "official_links": [],
@@ -2078,7 +2078,7 @@
       "procedure_id": "d3324617-0e06-4629-8fe5-0e854654fe42",
       "procurement_reference": "TUG-2026-0021",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://www.tugraz.at",
         "https://www.bvwg.gv.at/"
@@ -2182,7 +2182,7 @@
       "procedure_id": "TenderNed:552977",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/443475",
       "match_reasons": [
@@ -2225,7 +2225,7 @@
       "procedure_id": "TenderNed:552977",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/442895",
       "match_reasons": [
@@ -2360,7 +2360,7 @@
       "procedure_id": "TenderNed:612462",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/440822",
       "match_reasons": [
@@ -2658,7 +2658,7 @@
       "procedure_id": "SIMAP:d0c7a0c7-aca2-4ce5-80d5-85aa78f9483e",
       "procurement_reference": "43324",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/d0c7a0c7-aca2-4ce5-80d5-85aa78f9483e",
       "match_reasons": [
@@ -3020,7 +3020,7 @@
       "notice_version": "2",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-06T09:59:00+01:00"
       ],
@@ -3073,7 +3073,7 @@
       "notice_version": "2",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-06T09:59:00+01:00"
       ],
@@ -3228,7 +3228,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-13T00:00:00+01:00"
       ],
@@ -3517,7 +3517,7 @@
       "procedure_id": "SIMAP:6cf4f129-ad32-4306-9647-229393485b50",
       "procurement_reference": "46331",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/6cf4f129-ad32-4306-9647-229393485b50",
       "match_reasons": [
@@ -3563,7 +3563,7 @@
       "notice_version": "06",
       "procedure_id": "b1000000-c0de-4000-a000-00d463084429",
       "procurement_reference": "TOM-2026-DA",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-25T23:59:00+01:00"
       ],
@@ -3766,7 +3766,7 @@
       "notice_version": "01",
       "procedure_id": "a0074e82-66c3-415c-b596-ec8a670fb5cf",
       "procurement_reference": "PR1307069",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-03T09:00:00+01:00"
       ],
@@ -3868,7 +3868,7 @@
       "notice_version": "01",
       "procedure_id": "165b3927-9190-4f82-8f52-7ef3ea5ee612",
       "procurement_reference": "2026 Dez03 - 018",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-03T12:00:00+01:00"
       ],
@@ -3919,7 +3919,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-03T14:00:00+01:00"
       ],
@@ -3972,7 +3972,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-04T12:00:00+01:00"
       ],
@@ -4074,7 +4074,7 @@
       "notice_version": "01",
       "procedure_id": "b1000000-c0de-4000-a000-00d463294660",
       "procurement_reference": "A/HS6/473_111/26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-08T23:59:00+01:00"
       ],
@@ -4125,7 +4125,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-09T14:00:00+01:00"
       ],
@@ -4178,7 +4178,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-11T09:00:00+01:00"
       ],
@@ -4280,7 +4280,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-17T09:00:00+01:00"
       ],
@@ -4331,7 +4331,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-22T10:00:00+01:00"
       ],
@@ -4380,7 +4380,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "809597-2026",
       "procedure_id": "489a6007-8a80-4c3c-b5ca-9cd7992b559b",
       "procurement_reference": "26-178",
@@ -4435,7 +4435,7 @@
       "notice_version": "01",
       "procedure_id": "489a6007-8a80-4c3c-b5ca-9cd7992b559b",
       "procurement_reference": "26-178",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-22T10:00:00+01:00"
       ],
@@ -4484,7 +4484,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "853697-2026",
       "procedure_id": "b3118111-cbf2-48fc-b5e0-071bd67626d5",
       "procurement_reference": null,
@@ -4536,7 +4536,7 @@
       "notice_version": "01",
       "procedure_id": "b3118111-cbf2-48fc-b5e0-071bd67626d5",
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-23T12:00:00+01:00"
       ],
@@ -4587,7 +4587,7 @@
       "notice_version": "01",
       "procedure_id": "2f94fdd1-7208-4d90-a15d-f490b6172f31",
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-04T12:00:00+01:00"
       ],
@@ -4638,7 +4638,7 @@
       "notice_version": "01",
       "procedure_id": "01a23196-9550-41fc-b244-f1215f068ee1",
       "procurement_reference": "O-6226-IPFMO",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-08T10:00:00+01:00"
       ],
@@ -4691,7 +4691,7 @@
       "notice_version": "01",
       "procedure_id": "165b3927-9190-4f82-8f52-7ef3ea5ee612",
       "procurement_reference": "2026 Dez03 - 018",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-11T12:00:00+01:00"
       ],
@@ -4742,7 +4742,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "864646-2026",
       "procedure_id": "08dfca9a-afdc-47a0-bee2-c1fa75c60c98",
       "procurement_reference": "078/2026",
@@ -4797,7 +4797,7 @@
       "notice_version": "01",
       "procedure_id": "08dfca9a-afdc-47a0-bee2-c1fa75c60c98",
       "procurement_reference": "078/2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-12T08:00:00+01:00"
       ],
@@ -4868,7 +4868,7 @@
       "lot_key": null,
       "canton": "NW",
       "final_user": null,
-      "source_unavailable": false
+      "source_unavailable": true
     },
     {
       "id": "BKMS:26117424:1",
@@ -4896,7 +4896,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-14T11:00:00+01:00"
       ],
@@ -4949,7 +4949,7 @@
       "notice_version": "01",
       "procedure_id": "c142d065-32cb-4b91-8cab-bd9074d0abe3",
       "procurement_reference": "Modernisierung 3-2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-14T23:59:00+01:00"
       ],
@@ -5002,7 +5002,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-20T10:00:00+01:00"
       ],
@@ -5055,7 +5055,7 @@
       "procedure_id": "TenderNed:625534",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/452384",
       "match_reasons": [
@@ -5098,7 +5098,7 @@
       "procedure_id": "SIMAP:0d9fa9e5-735f-4101-a81d-c4a31299eff0",
       "procurement_reference": "47142",
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/0d9fa9e5-735f-4101-a81d-c4a31299eff0",
       "match_reasons": [
@@ -5191,7 +5191,7 @@
       "notice_version": "01",
       "procedure_id": "87ab22cb-db9d-483b-a9c0-74d2fa5871e4",
       "procurement_reference": "33-26 (200) BGK",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-13T03:08:10Z",
       "official_links": [],
@@ -5238,7 +5238,7 @@
       "procedure_id": null,
       "procurement_reference": "10042570 - 2",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -5285,7 +5285,7 @@
       "procedure_id": null,
       "procurement_reference": "10044299",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -5332,7 +5332,7 @@
       "procedure_id": "TenderNed:623829",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -5375,7 +5375,7 @@
       "procedure_id": "TenderNed:625724",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -5418,7 +5418,7 @@
       "procedure_id": "TenderNed:626822",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -5461,7 +5461,7 @@
       "procedure_id": "TenderNed:626822",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -5504,7 +5504,7 @@
       "procedure_id": "SIMAP:e2283bf7-9da2-461d-887b-e9c00c7f4c51",
       "procurement_reference": "45123",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -5596,7 +5596,7 @@
       "notice_version": "01",
       "procedure_id": "8d931ab7-70f8-4d72-8ac7-b62123538a31",
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-04T03:08:10Z",
       "official_links": [],
@@ -5643,7 +5643,7 @@
       "notice_version": "01",
       "procedure_id": "218497a5-80a1-4c5d-bb5c-3d4f5f50083e",
       "procurement_reference": "V-05/2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-05T03:22:39Z",
       "official_links": [],
@@ -5782,7 +5782,7 @@
       "notice_version": "01",
       "procedure_id": "f2a3896f-1908-4302-981c-c9e78ecf453e",
       "procurement_reference": "PR1313652-2720- W",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-02T03:22:16Z",
       "official_links": [],
@@ -5831,7 +5831,7 @@
       "procedure_id": "SIMAP:a153c660-9ba3-46c8-b4b2-9703524e9c67",
       "procurement_reference": "36820",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -6064,7 +6064,7 @@
       "notice_version": "01",
       "procedure_id": null,
       "procurement_reference": "730.I.26.153",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-09T03:06:21Z",
       "official_links": [
@@ -6115,7 +6115,7 @@
       "notice_version": "01",
       "procedure_id": "d30ed53e-ed2b-4c2d-b476-8b64a4672fb1",
       "procurement_reference": "044/2026 (RIG_GRC2027)",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-01T03:22:27Z",
       "official_links": [],
@@ -6164,7 +6164,7 @@
       "notice_version": "01",
       "procedure_id": "0199e22c-9ff0-454c-85c9-a9e3bde883de",
       "procurement_reference": "5201AS_FW25",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-15T13:08:04Z",
       "official_links": [],
@@ -6260,7 +6260,7 @@
       "procedure_id": "TenderNed:616714",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -6305,7 +6305,7 @@
       "procedure_id": "TenderNed:630437",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -6350,7 +6350,7 @@
       "notice_version": "01",
       "procedure_id": "30780525-5e61-459b-910b-ff638ac26b58",
       "procurement_reference": "2026-07-28-Bu",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-15T08:20:05Z",
       "official_links": [],
@@ -6444,7 +6444,7 @@
       "notice_version": "01",
       "procedure_id": "5984f3f6-777b-4f66-a06a-017a185b549c",
       "procurement_reference": "6015-163_1_CBBE",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-03T03:24:04Z",
       "official_links": [],
@@ -6589,7 +6589,7 @@
       "procedure_id": "SIMAP:8003d789-9800-4e22-9eb5-1bb2a06a3702",
       "procurement_reference": "48038",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -6686,7 +6686,7 @@
       "procedure_id": "45a98f9b-46c7-4053-9337-6b00a96ce10b",
       "procurement_reference": "EK2/MT/2026/097",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://salk.vemap.com",
         "https://www.vemap.com"
@@ -6872,7 +6872,7 @@
       "notice_version": "01",
       "procedure_id": "b34721e2-d4c3-4a75-85fc-03ae3a6a107d",
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-01T10:42:04Z",
       "official_links": [],
@@ -6921,7 +6921,7 @@
       "procedure_id": "TenderNed:629741",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -7057,7 +7057,7 @@
       "notice_version": "01",
       "procedure_id": "7d589f8f-bf61-4f2c-a597-28e09545aa1e",
       "procurement_reference": "2026-352",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -7108,7 +7108,7 @@
       "notice_version": "01",
       "procedure_id": "01a11050-5bdd-4356-881e-8b044dce491a",
       "procurement_reference": "Diako 10/2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-21T15:58:04Z",
       "official_links": [],
@@ -7243,7 +7243,7 @@
       "procedure_id": "TenderNed:620245",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -7286,7 +7286,7 @@
       "procedure_id": "TenderNed:620245",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -7329,7 +7329,7 @@
       "notice_version": "01",
       "procedure_id": "2a71f559-a13f-4b43-a6bf-0adcb17f9041",
       "procurement_reference": "2026/12-51732",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-08T03:08:04Z",
       "official_links": [],
@@ -7425,7 +7425,7 @@
       "procedure_id": null,
       "procurement_reference": "2026-216",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -7802,7 +7802,7 @@
       "procedure_id": "SIMAP:f52117f7-ace3-451d-8e82-f0cefa5afc6d",
       "procurement_reference": "47318",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -7848,7 +7848,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-11T07:01:12Z",
       "official_links": [
@@ -7897,7 +7897,7 @@
       "procedure_id": null,
       "procurement_reference": "2026-206",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -7942,7 +7942,7 @@
       "procedure_id": "TenderNed:570762",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/447326",
       "match_reasons": [
@@ -7983,7 +7983,7 @@
       "procedure_id": "TenderNed:557582",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/453237",
       "match_reasons": [
@@ -8106,7 +8106,7 @@
       "procedure_id": "TenderNed:587333",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/450422",
       "match_reasons": [
@@ -8147,7 +8147,7 @@
       "procedure_id": "TenderNed:580421",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/453839",
       "match_reasons": [
@@ -8270,7 +8270,7 @@
       "procedure_id": "TenderNed:579544",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/450520",
       "match_reasons": [
@@ -8352,7 +8352,7 @@
       "procedure_id": "TenderNed:593016",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/441814",
       "match_reasons": [
@@ -8395,7 +8395,7 @@
       "procedure_id": "TenderNed:592207",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/444298",
       "match_reasons": [
@@ -8436,7 +8436,7 @@
       "procedure_id": "TenderNed:587802",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/452295",
       "match_reasons": [
@@ -8518,7 +8518,7 @@
       "procedure_id": "TenderNed:588047",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/453476",
       "match_reasons": [
@@ -8559,7 +8559,7 @@
       "procedure_id": "TenderNed:602886",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/448072",
       "match_reasons": [
@@ -8600,7 +8600,7 @@
       "procedure_id": "TenderNed:592938",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/451649",
       "match_reasons": [
@@ -8682,7 +8682,7 @@
       "procedure_id": "TenderNed:577122",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/447318",
       "match_reasons": [
@@ -8723,7 +8723,7 @@
       "procedure_id": "TenderNed:597884",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/441074",
       "match_reasons": [
@@ -8983,7 +8983,7 @@
       "procedure_id": "TenderNed:595399",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/440580",
       "match_reasons": [
@@ -9024,7 +9024,7 @@
       "procedure_id": "TenderNed:595399",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/453859",
       "match_reasons": [
@@ -9233,7 +9233,7 @@
       "procedure_id": "TenderNed:605005",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/451926",
       "match_reasons": [
@@ -9276,7 +9276,7 @@
       "procedure_id": "TenderNed:600349",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/444721",
       "match_reasons": [
@@ -9317,7 +9317,7 @@
       "procedure_id": "TenderNed:613811",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/441019",
       "match_reasons": [
@@ -9358,7 +9358,7 @@
       "procedure_id": null,
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://beschaffung.evn.at"
       ],
@@ -9585,7 +9585,7 @@
       "procedure_id": "TenderNed:602832",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/453653",
       "match_reasons": [
@@ -9626,7 +9626,7 @@
       "procedure_id": "TenderNed:618240",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/444424",
       "match_reasons": [
@@ -9667,7 +9667,7 @@
       "procedure_id": "TenderNed:618240",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/444336",
       "match_reasons": [
@@ -9857,7 +9857,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-10-27T10:00:00+01:00"
       ],
@@ -9973,50 +9973,6 @@
       "lead_reason": "暂未识别目标机构；不代表没有采购能力",
       "publication_type": "Aankondiging opdracht",
       "source_unavailable": true
-    },
-    {
-      "id": "SIMAP:0d109750-ea45-4590-b426-1daaa2dc2ca0",
-      "title": "Solutions automatisées de lavage et de désinfection aux HUG et à l’HDL",
-      "buyer": "Centrale d'achats et d'ingénierie biomédicale Vaud-Genève (CAIB)",
-      "country": "CH",
-      "region": null,
-      "description": " Le marché porte sur des prestations de fourniture, d'installation, de mise en service et de maintenance de solutions automatisées de lavage et de désinfection pour dispositifs médicaux non critiques type fauteuils roulants. La formation des techniciens de maintenance et des utilisateurs fait également partie du marché, tout comme le démontage, l’évacuation et l’élimination des anciens équipements. ",
-      "publication_date": "2026-09-24",
-      "deadline": "2026-10-28T10:00:00+01:00",
-      "budget_amount": null,
-      "budget_currency": null,
-      "source_url": "https://www.simap.ch/de/project-detail/c27d0ad6-0c42-470e-96d3-62a661c0b9ae",
-      "priority": "P3",
-      "match_score": 20,
-      "matched_products": [],
-      "verification_status": "官方公开来源；技术规格待复核",
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-12-17",
-      "status": "待核实",
-      "source": "SIMAP",
-      "notice_id": "0d109750-ea45-4590-b426-1daaa2dc2ca0",
-      "procedure_id": "SIMAP:c27d0ad6-0c42-470e-96d3-62a661c0b9ae:lot:8b0c2812-3906-49df-987f-64014c07c4c3",
-      "procurement_reference": "43882",
-      "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
-      "official_links": [],
-      "deadline_source": "https://www.simap.ch/de/project-detail/c27d0ad6-0c42-470e-96d3-62a661c0b9ae",
-      "match_reasons": [
-        "仅涉及自动化，需先确认是否包含机器人采购"
-      ],
-      "institution_type": "other",
-      "institution_label": "其他／待确认",
-      "education_research": false,
-      "institution_evidence": [],
-      "procurement_for_education": false,
-      "institution_relation": "未发现明确教育科研机构线索",
-      "lead_priority": "C",
-      "lead_reason": "暂未识别目标机构；不代表没有采购能力",
-      "publication_type": "tender",
-      "lot_key": "8b0c2812-3906-49df-987f-64014c07c4c3",
-      "canton": "VD",
-      "final_user": "Hôpitaux universitaires de Genève (HUG) et Hôpital de Lavaux (HDL)",
-      "source_unavailable": false
     },
     {
       "id": "TENDERNED:439910",
@@ -10220,7 +10176,7 @@
       "procedure_id": "331bce0a-81d1-4e25-be01-4ff9953a1243",
       "procurement_reference": "2026/14",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://ooeg.vemap.com",
         "https://www.vemap.com"
@@ -10365,7 +10321,7 @@
       "procedure_id": "TenderNed:612942",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/440870",
       "match_reasons": [
@@ -10989,7 +10945,7 @@
       "notice_version": "2",
       "procedure_id": "8e03c5e0-db71-4c04-a6fc-ba54d7c031cb",
       "procurement_reference": "HS-MS-035-2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-06T10:00:00+01:00"
       ],
@@ -11374,7 +11330,7 @@
       "procedure_id": "TenderNed:614739",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/446925",
       "match_reasons": [
@@ -11415,7 +11371,7 @@
       "procedure_id": "TenderNed:614739",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/441724",
       "match_reasons": [
@@ -12328,7 +12284,7 @@
       "procedure_id": "TenderNed:613138",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/440863",
       "match_reasons": [
@@ -12369,7 +12325,7 @@
       "procedure_id": "TenderNed:613138",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/440537",
       "match_reasons": [
@@ -12546,7 +12502,7 @@
       "notice_version": "01",
       "procedure_id": "e657864f-5346-4c3a-ac27-8d0dd5b0b453",
       "procurement_reference": "PR1297775-2180-B",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-13T11:00:00+01:00"
       ],
@@ -12744,7 +12700,7 @@
       "procedure_id": "331bce0a-81d1-4e25-be01-4ff9953a1243",
       "procurement_reference": "2026/14",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://ooeg.vemap.com",
         "https://www.vemap.com"
@@ -12981,7 +12937,7 @@
       "procedure_id": "TenderNed:612703",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/445292",
       "match_reasons": [
@@ -13340,7 +13296,7 @@
       "procedure_id": "TenderNed:613271",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/440618",
       "match_reasons": [
@@ -13381,7 +13337,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-18T11:00:00+01:00"
       ],
@@ -13430,7 +13386,7 @@
       "notice_version": "2",
       "procedure_id": "0b4dfd0d-c42d-45c0-8cc1-007226e04143",
       "procurement_reference": "BA077-26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-18T12:00:00+01:00"
       ],
@@ -13479,7 +13435,7 @@
       "notice_version": "3",
       "procedure_id": "0b4dfd0d-c42d-45c0-8cc1-007226e04143",
       "procurement_reference": "BA077-26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-18T12:00:00+01:00"
       ],
@@ -13967,7 +13923,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-20T12:00:00+01:00"
       ],
@@ -14117,7 +14073,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-23T09:00:00+01:00"
       ],
@@ -14219,7 +14175,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-23T10:00:00+01:00"
       ],
@@ -14651,7 +14607,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-24T23:59:00+01:00"
       ],
@@ -14746,7 +14702,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-25T10:00:00+01:00"
       ],
@@ -14844,7 +14800,7 @@
       "notice_version": "01",
       "procedure_id": "9f436152-496e-46e2-a822-6ab8574a2c61",
       "procurement_reference": "111vb/032-0099#014",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-25T12:00:00+01:00"
       ],
@@ -15029,7 +14985,7 @@
       "notice_version": "01",
       "procedure_id": "638e0aca-d9ed-41f9-8922-c8b65e6918b6",
       "procurement_reference": "TLS011-446-2026-11V-2-4",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-27T10:00:00+01:00"
       ],
@@ -15127,7 +15083,7 @@
       "notice_version": "01",
       "procedure_id": "b0ac3edd-ad96-4c81-a008-2c2cdafa8119",
       "procurement_reference": "4700",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-27T12:00:00+01:00"
       ],
@@ -15176,7 +15132,7 @@
       "notice_version": "01",
       "procedure_id": "395ad434-65df-4e8b-b493-292cfde4d4fc",
       "procurement_reference": "2026-064-App-O-EU",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-27T12:00:00+01:00"
       ],
@@ -15225,7 +15181,7 @@
       "notice_version": "1",
       "procedure_id": "8118c654-0e85-4adf-9364-2e44d86bbf36",
       "procurement_reference": "LL-04",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-27T13:59:00+01:00"
       ],
@@ -15274,7 +15230,7 @@
       "notice_version": "2",
       "procedure_id": "8118c654-0e85-4adf-9364-2e44d86bbf36",
       "procurement_reference": "LL-04",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-27T13:59:00+01:00"
       ],
@@ -15415,7 +15371,7 @@
       "procedure_id": "331bce0a-81d1-4e25-be01-4ff9953a1243",
       "procurement_reference": "2026/14",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://ooeg.vemap.com",
         "https://www.vemap.com"
@@ -15462,7 +15418,7 @@
       "notice_version": "01",
       "procedure_id": "121759a9-1703-4637-a68b-7da3c091d3dd",
       "procurement_reference": "EL 6/26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-30T09:00:00+01:00"
       ],
@@ -15591,7 +15547,7 @@
       "notice_version": "01",
       "procedure_id": "f7ff2e94-1682-4fca-b068-72c2f1ee22ab",
       "procurement_reference": "26-006-O-EU",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-30T12:00:00+01:00"
       ],
@@ -15729,7 +15685,7 @@
       "notice_version": "1",
       "procedure_id": "7e85bc35-b2b8-4ec0-a78f-db360732884c",
       "procurement_reference": "VPB/2BB/DN021",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-11-30T13:00:00+01:00"
       ],
@@ -15870,7 +15826,7 @@
       "procedure_id": "TenderNed:618812",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/444920",
       "match_reasons": [
@@ -15911,7 +15867,7 @@
       "notice_version": "01",
       "procedure_id": "1ded3243-cfd5-4b19-ac45-e59b5e4507ec",
       "procurement_reference": "VV022-26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-01T13:00:00+01:00"
       ],
@@ -15960,7 +15916,7 @@
       "notice_version": "01",
       "procedure_id": "1ded3243-cfd5-4b19-ac45-e59b5e4507ec",
       "procurement_reference": "VV022-26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-01T13:00:00+01:00"
       ],
@@ -16009,7 +15965,7 @@
       "procedure_id": "SIMAP:a5d3d611-dd22-4630-b2ef-48e3e9f36ad6",
       "procurement_reference": "45025",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/a5d3d611-dd22-4630-b2ef-48e3e9f36ad6",
       "match_reasons": [
@@ -16053,7 +16009,7 @@
       "notice_version": "01",
       "procedure_id": "6de70533-0b66-4baa-8881-0e1e2dd080d7",
       "procurement_reference": "PR1275392-3460-W",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-02T11:00:00+01:00"
       ],
@@ -16104,7 +16060,7 @@
       "procedure_id": "SIMAP:5cbbd72a-a9f2-4c15-9774-5f7b22c93819",
       "procurement_reference": "46595",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/5cbbd72a-a9f2-4c15-9774-5f7b22c93819",
       "match_reasons": [
@@ -16148,7 +16104,7 @@
       "notice_version": "01",
       "procedure_id": "b75544ee-43aa-4ea4-a2d3-7d14a712dff2",
       "procurement_reference": "482/25",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-02T12:00:00+01:00"
       ],
@@ -16281,7 +16237,7 @@
       "notice_version": "01",
       "procedure_id": "595620c1-3ffd-45f4-a508-33b25339dce5",
       "procurement_reference": "DFG_2026_III-WGI_EU48",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-04T12:00:00+01:00"
       ],
@@ -16332,7 +16288,7 @@
       "notice_version": "01",
       "procedure_id": "65adb093-66ff-4c61-b051-81181474b00a",
       "procurement_reference": "PR1320279-3460-P",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-07T08:00:00+01:00"
       ],
@@ -16383,7 +16339,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-07T10:00:00+01:00"
       ],
@@ -16432,7 +16388,7 @@
       "notice_version": "2",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-07T10:00:00+01:00"
       ],
@@ -16481,7 +16437,7 @@
       "procedure_id": "TenderNed:616709",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/443174",
       "match_reasons": [
@@ -16522,7 +16478,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-07T11:00:00+01:00"
       ],
@@ -16571,7 +16527,7 @@
       "notice_version": "01",
       "procedure_id": "90080b89-9695-4df2-8b9f-7bd1f0adc282",
       "procurement_reference": "#8181-701317",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-07T11:00:00+01:00"
       ],
@@ -16709,7 +16665,7 @@
       "procedure_id": "TenderNed:619682",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/446380",
       "match_reasons": [
@@ -16750,7 +16706,7 @@
       "notice_version": "1",
       "procedure_id": "f86249bf-8ef6-46aa-9453-361045078ff6",
       "procurement_reference": "OB2-V-2026-32-D",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-08T10:00:00+01:00"
       ],
@@ -16986,7 +16942,7 @@
       "notice_version": "01",
       "procedure_id": "b43c78dc-f76d-4337-bc45-b6d06b9aaa9e",
       "procurement_reference": "2026-017",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-09T10:00:00+01:00"
       ],
@@ -17080,7 +17036,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-09T11:00:00+01:00"
       ],
@@ -17131,7 +17087,7 @@
       "procedure_id": "TenderNed:625749",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/449839",
       "match_reasons": [
@@ -17172,7 +17128,7 @@
       "notice_version": "1",
       "procedure_id": "41428176-e500-4147-8df4-27e142c95bdf",
       "procurement_reference": "46/2026/DE/E17",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-10T10:00:00+01:00"
       ],
@@ -17221,7 +17177,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-10T11:00:00+01:00"
       ],
@@ -17272,7 +17228,7 @@
       "notice_version": "01",
       "procedure_id": "2d882b30-ca31-41cd-b662-36484cd27314",
       "procurement_reference": "2026-VG-GL20-0346a",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-10T11:00:00+01:00"
       ],
@@ -17321,7 +17277,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-11T09:30:00+01:00"
       ],
@@ -17370,7 +17326,7 @@
       "notice_version": "01",
       "procedure_id": "90080b89-9695-4df2-8b9f-7bd1f0adc282",
       "procurement_reference": "#8181-701317",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-11T11:00:00+01:00"
       ],
@@ -17419,7 +17375,7 @@
       "notice_version": "1",
       "procedure_id": "1f09fb60-d876-405f-838d-76e96f766422",
       "procurement_reference": "368-26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-11T11:30:00+01:00"
       ],
@@ -17468,7 +17424,7 @@
       "procedure_id": "TenderNed:601525",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/448811",
       "match_reasons": [
@@ -17558,7 +17514,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-14T13:00:00+01:00"
       ],
@@ -17609,7 +17565,7 @@
       "notice_version": "01",
       "procedure_id": "6383e2f8-3daa-45cb-a9c7-0489c038de9f",
       "procurement_reference": "86/30/26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T08:00:00+01:00"
       ],
@@ -17658,7 +17614,7 @@
       "notice_version": "2",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T09:00:00+01:00"
       ],
@@ -17707,7 +17663,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T10:00:00+01:00"
       ],
@@ -17758,7 +17714,7 @@
       "notice_version": "01",
       "procedure_id": "b8e19a23-fac7-4014-8bfb-ed4516e81bbb",
       "procurement_reference": "25041-040",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T10:00:00+01:00"
       ],
@@ -17807,7 +17763,7 @@
       "notice_version": "01",
       "procedure_id": "84f77d5a-d0fe-43a3-b96b-eaa87c0ddea8",
       "procurement_reference": "4226",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T10:00:00+01:00"
       ],
@@ -17856,7 +17812,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T11:00:00+01:00"
       ],
@@ -17905,7 +17861,7 @@
       "procedure_id": "SIMAP:b3fdd2ee-3db6-4c39-abfc-5f297bada40d",
       "procurement_reference": "43387",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/b3fdd2ee-3db6-4c39-abfc-5f297bada40d",
       "match_reasons": [
@@ -17949,7 +17905,7 @@
       "notice_version": "01",
       "procedure_id": "ec409302-c3a0-4e69-8311-a86f65396c87",
       "procurement_reference": "107-26 (200) HAL",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-15T12:00:00+01:00"
       ],
@@ -18183,7 +18139,7 @@
       "notice_version": "01",
       "procedure_id": "5e60a9a7-fa8f-46c2-8a03-0f87fe7f0a41",
       "procurement_reference": "TU-072/26-201-ZMN",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-16T09:29:00+01:00"
       ],
@@ -18234,7 +18190,7 @@
       "notice_version": "1",
       "procedure_id": "8f21816c-1953-4fb6-a11b-ec2623aa38df",
       "procurement_reference": "2026-811-FMS012",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-16T10:00:00+01:00"
       ],
@@ -18283,7 +18239,7 @@
       "notice_version": "01",
       "procedure_id": "23a6ad97-1e9b-4659-8a25-ff9de125c437",
       "procurement_reference": "2026-811-000172",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-17T09:00:00+01:00"
       ],
@@ -18332,7 +18288,7 @@
       "notice_version": "01",
       "procedure_id": "7c56c0ba-a853-4bfc-8d1c-792e99acd08c",
       "procurement_reference": "2026.1134 Rietberg",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-17T12:00:00+01:00"
       ],
@@ -18381,7 +18337,7 @@
       "procedure_id": "TenderNed:618295",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/448214",
       "match_reasons": [
@@ -18422,7 +18378,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-18T11:00:00+01:00"
       ],
@@ -18471,7 +18427,7 @@
       "notice_version": "01",
       "procedure_id": "be1021fd-0754-4d7c-b98f-eabd6b4d9903",
       "procurement_reference": "2026_108_MK",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-18T12:00:00+01:00"
       ],
@@ -18526,7 +18482,7 @@
       "notice_version": "01",
       "procedure_id": "be1021fd-0754-4d7c-b98f-eabd6b4d9903",
       "procurement_reference": "2026_108_MK",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-18T12:00:00+01:00"
       ],
@@ -18577,7 +18533,7 @@
       "notice_version": "01",
       "procedure_id": "d707b9b3-5085-4c71-b402-ae3cf6d34c28",
       "procurement_reference": "GBE-2026-0356",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-21T08:00:00+01:00"
       ],
@@ -18628,7 +18584,7 @@
       "notice_version": "2",
       "procedure_id": "41428176-e500-4147-8df4-27e142c95bdf",
       "procurement_reference": "46/2026/DE/E17",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-21T10:00:00+01:00"
       ],
@@ -18677,7 +18633,7 @@
       "notice_version": "01",
       "procedure_id": "20922193-479b-4fc1-bc79-1b1ca30dc7fe",
       "procurement_reference": "26-102579",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-21T10:00:00+01:00"
       ],
@@ -18726,7 +18682,7 @@
       "notice_version": "01",
       "procedure_id": "9257dd05-12b5-4b91-8e9d-8f1445350f2f",
       "procurement_reference": "E_2690_PR1323015",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-21T12:00:00+01:00"
       ],
@@ -18777,7 +18733,7 @@
       "notice_version": "01",
       "procedure_id": "751d53ea-3e78-47f0-9452-83d1f6244109",
       "procurement_reference": "TI.ES-IE-A-0598-2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-21T12:10:00+01:00"
       ],
@@ -18826,7 +18782,7 @@
       "notice_version": "01",
       "procedure_id": "543e56e9-a0a6-4185-acbc-d4d8305909e1",
       "procurement_reference": "VV004-26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-21T13:00:00+01:00"
       ],
@@ -18875,7 +18831,7 @@
       "notice_version": "01",
       "procedure_id": "1d16154e-ac55-43ad-8688-9da11375d167",
       "procurement_reference": "SV-FLA-261119-010",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-21T14:00:00+01:00"
       ],
@@ -18924,7 +18880,7 @@
       "notice_version": "01",
       "procedure_id": "a4b3b84e-4a2e-4374-b218-1a2d30928847",
       "procurement_reference": "P732-32",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2026-12-22T11:30:00+01:00"
       ],
@@ -18973,7 +18929,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-04T09:00:00+01:00"
       ],
@@ -19022,7 +18978,7 @@
       "notice_version": "01",
       "procedure_id": "a4b3b84e-4a2e-4374-b218-1a2d30928847",
       "procurement_reference": "P732-32",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-07T10:00:00+01:00"
       ],
@@ -19067,7 +19023,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "820713-2026",
       "procedure_id": "606347bb-c999-49f8-b9b9-75cb32287fae",
       "procurement_reference": "SV-KWA-261125-003",
@@ -19117,7 +19073,7 @@
       "procedure_id": "TenderNed:621605",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/447180",
       "match_reasons": [
@@ -19158,7 +19114,7 @@
       "notice_version": "01",
       "procedure_id": "ec409302-c3a0-4e69-8311-a86f65396c87",
       "procurement_reference": "107-26 (200) HAL",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-08T12:00:00+01:00"
       ],
@@ -19203,7 +19159,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "828219-2026",
       "procedure_id": "360a583a-dca7-4e20-b0ef-8352fecefdcc",
       "procurement_reference": "MPG-MPL-260020",
@@ -19252,7 +19208,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "825718-2026",
       "procedure_id": "bf70e988-fc90-4632-a5f7-eaff74ff08f1",
       "procurement_reference": "PR1326786",
@@ -19304,7 +19260,7 @@
       "procedure_id": "TenderNed:627699",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/451220",
       "match_reasons": [
@@ -19345,7 +19301,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-12T10:00:00+01:00"
       ],
@@ -19394,7 +19350,7 @@
       "notice_version": "01",
       "procedure_id": "4b33b575-c169-4084-a7d2-b42674788827",
       "procurement_reference": "26-123159",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-12T10:00:00+01:00"
       ],
@@ -19443,7 +19399,7 @@
       "notice_version": "01",
       "procedure_id": "852d5606-8084-4fc3-890c-0aca5cab4cdb",
       "procurement_reference": "26-119986",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-12T10:00:00+01:00"
       ],
@@ -19492,7 +19448,7 @@
       "notice_version": "01",
       "procedure_id": "fa34f5b5-26bb-45e4-8b37-2057703724cf",
       "procurement_reference": "26-118346",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-12T10:00:00+01:00"
       ],
@@ -19541,7 +19497,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-12T11:01:00+01:00"
       ],
@@ -19590,7 +19546,7 @@
       "notice_version": "01",
       "procedure_id": "3c19f32f-bd3b-4c2c-a5e8-3b4091d39970",
       "procurement_reference": "2026-214",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-13T10:00:00+01:00"
       ],
@@ -19639,7 +19595,7 @@
       "notice_version": "01",
       "procedure_id": "3c19f32f-bd3b-4c2c-a5e8-3b4091d39970",
       "procurement_reference": "2026-214",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-13T10:00:00+01:00"
       ],
@@ -19688,7 +19644,7 @@
       "procedure_id": "TenderNed:599162",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/448853",
       "match_reasons": [
@@ -19729,7 +19685,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-13T11:50:00+01:00"
       ],
@@ -19774,7 +19730,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "872061-2026",
       "procedure_id": "973204d7-0a49-4f68-a6ad-a765e1b4c35d",
       "procurement_reference": "2026-ZVH-89",
@@ -19820,7 +19776,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "811636-2026",
       "procedure_id": "be91dee3-34b9-4be9-a4b9-121dcf2ac1a2",
       "procurement_reference": "42/2600042901",
@@ -19869,7 +19825,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "841422-2026",
       "procedure_id": "be91dee3-34b9-4be9-a4b9-121dcf2ac1a2",
       "procurement_reference": "42/2600042901",
@@ -19918,7 +19874,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "854568-2026",
       "procedure_id": "be91dee3-34b9-4be9-a4b9-121dcf2ac1a2",
       "procurement_reference": "42/2600042901",
@@ -19971,7 +19927,7 @@
       "notice_version": "01",
       "procedure_id": "acbc5c88-30ea-456e-b0e5-e99cc97dec8f",
       "procurement_reference": "2026100666",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-15T10:00:00+01:00"
       ],
@@ -20020,7 +19976,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-15T12:00:00+01:00"
       ],
@@ -20069,7 +20025,7 @@
       "procedure_id": "TenderNed:628698",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/452448",
       "match_reasons": [
@@ -20112,7 +20068,7 @@
       "procedure_id": "SIMAP:ea51caf2-1653-4a1b-bd60-c429cfe6d49d",
       "procurement_reference": "47677",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/ea51caf2-1653-4a1b-bd60-c429cfe6d49d",
       "match_reasons": [
@@ -20154,7 +20110,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "800961-2026",
       "procedure_id": "ea51caf2-1653-4a1b-bd60-c429cfe6d49d",
       "procurement_reference": null,
@@ -20206,7 +20162,7 @@
       "notice_version": "02",
       "procedure_id": "932efd95-3e58-48b1-8715-eff4d8cf8703",
       "procurement_reference": "VOEK 048-26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-18T09:00:00+01:00"
       ],
@@ -20255,7 +20211,7 @@
       "procedure_id": "TenderNed:629871",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/452823",
       "match_reasons": [
@@ -20296,7 +20252,7 @@
       "notice_version": "01",
       "procedure_id": "3fa22cd6-da23-4cd5-ab7f-8531bbb73974",
       "procurement_reference": "2026-068",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-18T23:59:00+01:00"
       ],
@@ -20341,7 +20297,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "801191-2026",
       "procedure_id": "b83a3e72-69b0-4245-b28d-c3cc6786ae20",
       "procurement_reference": "S-BSB-ZV-2026-0003",
@@ -20391,7 +20347,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-21T09:00:00+01:00"
       ],
@@ -20440,7 +20396,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-21T09:00:00+01:00"
       ],
@@ -20489,7 +20445,7 @@
       "procedure_id": "SIMAP:04362e67-dc7b-4813-bc12-5f13236f57a4",
       "procurement_reference": "48337",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.simap.ch/de/project-detail/04362e67-dc7b-4813-bc12-5f13236f57a4",
       "match_reasons": [
@@ -20533,7 +20489,7 @@
       "notice_version": "2",
       "procedure_id": "8f21816c-1953-4fb6-a11b-ec2623aa38df",
       "procurement_reference": "2026-811-FMS012",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-26T10:00:00+01:00"
       ],
@@ -20582,7 +20538,7 @@
       "procedure_id": "a9f25a2e-6fe6-4407-afec-d87ebb251022",
       "procurement_reference": "2026/39",
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://pensionsversicherung.vemap.com/home/bekannt/anzeigen.html?annID=444",
         "https://pensionsversicherung.vemap.com",
@@ -20628,7 +20584,7 @@
       "notice_version": "01",
       "procedure_id": "acbc5c88-30ea-456e-b0e5-e99cc97dec8f",
       "procurement_reference": "2026100666",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-01-29T10:00:00+01:00"
       ],
@@ -20677,7 +20633,7 @@
       "procedure_id": "TenderNed:627699",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/451540",
       "match_reasons": [
@@ -20714,7 +20670,7 @@
       "last_seen": "2026-12-17",
       "status": "投标中",
       "source": "TED",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "notice_id": "819905-2026",
       "procedure_id": "73f84d5e-60a8-4202-8a8d-79137a924d4c",
       "procurement_reference": "111vb/032-0099#022",
@@ -20765,7 +20721,7 @@
       "notice_version": "01",
       "procedure_id": "73f84d5e-60a8-4202-8a8d-79137a924d4c",
       "procurement_reference": "111vb/032-0099#022",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-02-02T12:00:00+01:00"
       ],
@@ -20814,7 +20770,7 @@
       "notice_version": "01",
       "procedure_id": "73f84d5e-60a8-4202-8a8d-79137a924d4c",
       "procurement_reference": "111vb/032-0099#022",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [
         "2027-02-02T12:00:00+01:00"
       ],
@@ -20863,7 +20819,7 @@
       "procedure_id": "TenderNed:626313",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/452822",
       "match_reasons": [
@@ -20904,7 +20860,7 @@
       "procedure_id": "TenderNed:619682",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/449884",
       "match_reasons": [
@@ -20945,7 +20901,7 @@
       "procedure_id": "TenderNed:631084",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/453881",
       "match_reasons": [
@@ -20986,7 +20942,7 @@
       "procedure_id": "TenderNed:554912",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": "https://www.tenderned.nl/aankondigingen/overzicht/447558",
       "match_reasons": [
@@ -21067,7 +21023,7 @@
       "procedure_id": null,
       "procurement_reference": "10043671",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -21112,7 +21068,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-13T07:01:26Z",
       "official_links": [
@@ -21251,7 +21207,7 @@
       "notice_version": "01",
       "procedure_id": "4fba5414-6251-47e1-8f73-2b6dd8a83a38",
       "procurement_reference": "Vergabe 0009/2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-11T03:08:13Z",
       "official_links": [],
@@ -21296,7 +21252,7 @@
       "notice_version": "01",
       "procedure_id": "4fba5414-6251-47e1-8f73-2b6dd8a83a38",
       "procurement_reference": "Vergabe 0009/2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -21556,7 +21512,7 @@
       "notice_version": "01",
       "procedure_id": "d1c522a8-ac74-4c71-aa69-cf27698c4634",
       "procurement_reference": "PR1184859-3460-P",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-01T14:14:04Z",
       "official_links": [],
@@ -21685,7 +21641,7 @@
       "procedure_id": "TenderNed:623638",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -21708,7 +21664,7 @@
       "buyer": "Centrale commune d'achats (CCA)",
       "country": "CH",
       "region": null,
-      "description": "",
+      "description": " La République et canton de Genève, soit le Service de la consommation et des affaires vétérinaires, souhaite acquérir l'instrument de laboratoire suivant :  GC-MS/MS équipé d’un système automatisé de préparation d’échantillon.    Ce système sera utilisé par le secteur des substances étrangères du SCAV pour la réalisation des analyses de contrôle des résidus de pesticides dans les denrées alimentaires d’origine végétale mises sur le marché dans le canton de Genève.  La Centrale commune d'achats est chargée de lancer et de mener la présente procédure d'appel d'offres public pour trouver un fournisseur capable d'offrir l'appareil recherché. ",
       "publication_date": "2026-11-26",
       "deadline": null,
       "budget_amount": null,
@@ -21717,7 +21673,7 @@
       "priority": "P3",
       "match_score": 20,
       "matched_products": [],
-      "verification_status": "SIMAP 官方索引；详情访问失败，截止待核实",
+      "verification_status": "官方公开来源；技术规格待复核",
       "first_seen": "2026-11-26",
       "last_seen": "2026-12-17",
       "status": "待核实",
@@ -21726,7 +21682,7 @@
       "procedure_id": "SIMAP:a12d681e-5b7c-4a48-9f36-09aeee831608",
       "procurement_reference": "42869",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -21743,9 +21699,8 @@
       "publication_type": "award",
       "lot_key": null,
       "canton": null,
-      "final_user": null,
-      "detail_unavailable": true,
-      "source_unavailable": true
+      "final_user": "Centrale commune d'achats (CCA)",
+      "source_unavailable": false
     },
     {
       "id": "SIMAP:2092b96c-7b05-4803-b150-2a12751218cb",
@@ -21860,7 +21815,7 @@
       "procedure_id": null,
       "procurement_reference": "BVG00088691",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -21905,7 +21860,7 @@
       "procedure_id": "TenderNed:627265",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -21946,7 +21901,7 @@
       "notice_version": "02",
       "procedure_id": "f53c6de6-1179-44c2-90b7-cdb9b779a7fb",
       "procurement_reference": "PR1247063",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-03T03:10:35Z",
       "official_links": [],
@@ -21993,7 +21948,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-20T07:01:59Z",
       "official_links": [
@@ -22087,7 +22042,7 @@
       "notice_version": "01",
       "procedure_id": "537a62e2-6815-4b77-b495-41e893b5ee52",
       "procurement_reference": "2026/08-51638",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-04T03:23:21Z",
       "official_links": [],
@@ -22134,7 +22089,7 @@
       "notice_version": "01",
       "procedure_id": "debdae6e-9863-4929-a6fd-0ce42651b375",
       "procurement_reference": "EU-OV/2026-139",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-04T03:24:28Z",
       "official_links": [],
@@ -22318,7 +22273,7 @@
       "notice_version": "01",
       "procedure_id": "f25762f5-ec4c-4332-9679-528dc8b87477",
       "procurement_reference": "V/E736/26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -22369,7 +22324,7 @@
       "notice_version": "01",
       "procedure_id": "adeab12c-21ff-4b99-946d-d0e2d91bf61f",
       "procurement_reference": "OV 08-26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-01T12:40:04Z",
       "official_links": [],
@@ -22416,7 +22371,7 @@
       "procedure_id": "SIMAP:957049d7-a19e-4a68-83e3-eb4b13784f2c",
       "procurement_reference": "44556",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -22460,7 +22415,7 @@
       "notice_version": "01",
       "procedure_id": "9bb28335-4f86-40c5-964f-267c79761d76",
       "procurement_reference": "814-00-9499-101-30520",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -22509,7 +22464,7 @@
       "notice_version": "01",
       "procedure_id": "9bb28335-4f86-40c5-964f-267c79761d76",
       "procurement_reference": "814-00-9499-101-30520",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-04T03:22:55Z",
       "official_links": [],
@@ -22646,7 +22601,7 @@
       "procedure_id": "SIMAP:5f00b752-528b-4fe9-addc-b542810c160e",
       "procurement_reference": "48273",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -22690,7 +22645,7 @@
       "notice_version": "01",
       "procedure_id": "774d0998-71a7-4175-bc6f-38863f72b47b",
       "procurement_reference": "20261035",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-09T03:07:11Z",
       "official_links": [],
@@ -22737,7 +22692,7 @@
       "procedure_id": "SIMAP:eaecccfc-c553-447d-b351-3c6dff2e9b19",
       "procurement_reference": "45310",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -22830,7 +22785,7 @@
       "notice_version": "01",
       "procedure_id": "53d585ea-c5f6-4ec1-a5cd-c698b4031940",
       "procurement_reference": "2026-008",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -22973,7 +22928,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-18T07:01:08Z",
       "official_links": [
@@ -23067,7 +23022,7 @@
       "procedure_id": "SIMAP:4c253959-850f-4983-bc3d-5c264b09a10f",
       "procurement_reference": "48274",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -23111,7 +23066,7 @@
       "notice_version": "01",
       "procedure_id": "01943e68-90d5-48ec-b6ae-5d902ab283cf",
       "procurement_reference": "V-2026-0132",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -23160,7 +23115,7 @@
       "notice_version": "01",
       "procedure_id": "01943e68-90d5-48ec-b6ae-5d902ab283cf",
       "procurement_reference": "V-2026-0132",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-01T03:22:12Z",
       "official_links": [],
@@ -23205,7 +23160,7 @@
       "notice_version": "01",
       "procedure_id": "face36d2-4c88-446a-9cec-692961a68617",
       "procurement_reference": "R-IV/41-2026/22",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-08T03:10:18Z",
       "official_links": [],
@@ -23250,7 +23205,7 @@
       "procedure_id": "SIMAP:aac83e51-b535-46de-aeec-9b2a6663a43b",
       "procurement_reference": "45422",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -23294,7 +23249,7 @@
       "procedure_id": "TenderNed:627657",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -23335,7 +23290,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-06T07:01:13Z",
       "official_links": [
@@ -23357,6 +23312,47 @@
       "institution_relation": "未发现明确教育科研机构线索",
       "lead_priority": "C",
       "lead_reason": "暂未识别目标机构；不代表没有采购能力"
+    },
+    {
+      "id": "TENDERNED:454453",
+      "title": "DOS-2026-0004478 - Senior QA- en testautomatisering enginee",
+      "buyer": "Provincie Zuid-Holland",
+      "country": "NL",
+      "region": null,
+      "description": "Geachte heer/mevrouw,\n\nDe Provincie Zuid-Holland (hierna ‘PZH’ en/of ‘opdrachtgever’) heeft behoefte aan de inzet van een externe kandidaat voor de opdracht - Senior QA- en testautomatisering engineer. Graag nodigen wij u uit om hiervoor een aanbieding te doen.\n\nOp deze offerteaanvraag zijn de ‘Algemene Inkoopvoorwaarden Provincies voor leveringen en diensten 2022’ van toepassing, welke als bijlage bij de ‘Aanbestedingsleidraad zijn toegevoegd\nDOS-2016-0007287 DAS (Tijdelijke) inhuur I&A functies.",
+      "publication_date": "2026-12-17",
+      "deadline": null,
+      "budget_amount": null,
+      "budget_currency": null,
+      "source_url": "https://www.tenderned.nl/aankondigingen/overzicht/454453",
+      "priority": "P3",
+      "match_score": 20,
+      "matched_products": [],
+      "verification_status": "官方公开来源；技术规格待复核",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "待核实",
+      "source": "TENDERNED",
+      "notice_id": "454453",
+      "procedure_id": "TenderNed:632231",
+      "procurement_reference": null,
+      "notice_stage": "result",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
+      "official_links": [],
+      "deadline_source": null,
+      "match_reasons": [
+        "仅涉及自动化，需先确认是否包含机器人采购"
+      ],
+      "institution_type": "other",
+      "institution_label": "其他／待确认",
+      "education_research": false,
+      "institution_evidence": [],
+      "procurement_for_education": false,
+      "institution_relation": "未发现明确教育科研机构线索",
+      "lead_priority": "C",
+      "lead_reason": "暂未识别目标机构；不代表没有采购能力",
+      "publication_type": "Aankondiging gegunde opdracht",
+      "source_unavailable": false
     },
     {
       "id": "BKMS:312ede28-90fc-42e2-8207-492903c7f1c0:01",
@@ -23382,7 +23378,7 @@
       "notice_version": "01",
       "procedure_id": "1f89affa-61e8-4e4a-b209-64ca5de13a18",
       "procurement_reference": "Dez03-2026-11",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-09T03:10:37Z",
       "official_links": [],
@@ -23427,7 +23423,7 @@
       "notice_version": "01",
       "procedure_id": "1f89affa-61e8-4e4a-b209-64ca5de13a18",
       "procurement_reference": "Dez03-2026-11",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -23476,7 +23472,7 @@
       "notice_version": "01",
       "procedure_id": "be2200d9-90fe-448c-98dd-ace6014ce8d9",
       "procurement_reference": "L-66.26-2026-00306",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-06T05:50:04Z",
       "official_links": [],
@@ -23521,7 +23517,7 @@
       "procedure_id": "4d085bd8-b220-48cd-9aa5-4be93c58f28d",
       "procurement_reference": "Z_2026_060",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -23563,7 +23559,7 @@
       "procedure_id": "4d085bd8-b220-48cd-9aa5-4be93c58f28d",
       "procurement_reference": "Z_2026_060",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -23605,7 +23601,7 @@
       "notice_version": "01",
       "procedure_id": "35ae9c38-a4f1-4614-8cb9-3d5891f86ef9",
       "procurement_reference": "0047-25 (CXP4Y6JM1XS) (Los 2) (BvA)",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-01T03:26:11Z",
       "official_links": [],
@@ -23650,7 +23646,7 @@
       "notice_version": "01",
       "procedure_id": "f8fc2038-99fd-4bd7-a5b5-246876532321",
       "procurement_reference": "TU-056/26-201-ZMN",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-03T03:08:38Z",
       "official_links": [],
@@ -23740,7 +23736,7 @@
       "notice_version": "01",
       "procedure_id": "c6710dc0-9ccb-4504-aaf3-fdb6f66cadff",
       "procurement_reference": "2025-021",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-11T03:08:29Z",
       "official_links": [],
@@ -23785,7 +23781,7 @@
       "procedure_id": "TenderNed:629875",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -23826,7 +23822,7 @@
       "notice_version": "01",
       "procedure_id": "0d730afb-7bed-46a1-875b-727052902b3b",
       "procurement_reference": "2026-0059-AJ",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-13T10:24:05Z",
       "official_links": [],
@@ -23871,7 +23867,7 @@
       "notice_version": "01",
       "procedure_id": "0d730afb-7bed-46a1-875b-727052902b3b",
       "procurement_reference": "2026-0059-AJ",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -23920,7 +23916,7 @@
       "procedure_id": "SIMAP:4df3467b-1deb-49e9-a8a9-50b41a338f15",
       "procurement_reference": "41840",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -23966,7 +23962,7 @@
       "notice_version": "01",
       "procedure_id": "9894ff3e-611f-4f02-b5fa-553aa14d36aa",
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-20T05:54:07Z",
       "official_links": [],
@@ -24056,7 +24052,7 @@
       "notice_version": "01",
       "procedure_id": "4f3bcdc3-7725-4091-a67a-255c6d985a1d",
       "procurement_reference": "26-EN001-NE",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-12T03:08:17Z",
       "official_links": [],
@@ -24101,7 +24097,7 @@
       "notice_version": "01",
       "procedure_id": "b51c4487-211f-4140-8e0b-09baa6bc160e",
       "procurement_reference": "30-ZV-0079/25",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-06T03:22:37Z",
       "official_links": [],
@@ -24146,7 +24142,7 @@
       "procedure_id": "SIMAP:b4db7624-30bd-4330-8b44-b63e90423631",
       "procurement_reference": "44684",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -24190,7 +24186,7 @@
       "procedure_id": "1a260684-3a68-4191-a31f-351a2a87d49d",
       "procurement_reference": "2026/RAS",
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://ooeg.vemap.com",
         "https://www.vemap.com"
@@ -24280,7 +24276,7 @@
       "notice_version": "01",
       "procedure_id": "417585c7-68ee-4724-8e6b-e5709b5437a4",
       "procurement_reference": "26-010 OV",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -24329,7 +24325,7 @@
       "procedure_id": "49940d43-3cca-48ea-a455-96a7f20c8cad",
       "procurement_reference": "159198",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -24371,7 +24367,7 @@
       "notice_version": "01",
       "procedure_id": "22828a9b-8c16-4a33-b92e-294369e95b51",
       "procurement_reference": "VGSt9-2025-0008",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-11T03:24:36Z",
       "official_links": [],
@@ -24416,7 +24412,7 @@
       "notice_version": "01",
       "procedure_id": "22828a9b-8c16-4a33-b92e-294369e95b51",
       "procurement_reference": "VGSt9-2025-0008",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-12T03:08:28Z",
       "official_links": [],
@@ -24461,7 +24457,7 @@
       "notice_version": "01",
       "procedure_id": "992b482b-b539-406b-9c06-6e5afc6e2263",
       "procurement_reference": "2026-022",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-13T15:18:05Z",
       "official_links": [],
@@ -24508,7 +24504,7 @@
       "notice_version": "01",
       "procedure_id": "3e6dafb8-095b-40ab-8ca3-e03edfceda57",
       "procurement_reference": "PR1184925-3460-W",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-17T03:10:21Z",
       "official_links": [],
@@ -24645,7 +24641,7 @@
       "notice_version": "01",
       "procedure_id": "0632747a-7976-416a-be81-1a49d0e1ef8c",
       "procurement_reference": "12-23012_480-00",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-05T03:22:43Z",
       "official_links": [],
@@ -24780,7 +24776,7 @@
       "notice_version": "01",
       "procedure_id": "8293fd06-0021-494c-9e8e-0103dc3443ab",
       "procurement_reference": "26-06-015",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-26T03:22:30Z",
       "official_links": [],
@@ -24825,7 +24821,7 @@
       "procedure_id": "SIMAP:50742101-5173-4b6e-b887-229f3fee6597",
       "procurement_reference": "39919",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -24869,7 +24865,7 @@
       "notice_version": "01",
       "procedure_id": "86a22615-b30c-46b5-a4bc-dffbd6408314",
       "procurement_reference": "55/2026/EU/E16",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-19T03:08:51Z",
       "official_links": [],
@@ -24914,7 +24910,7 @@
       "notice_version": "01",
       "procedure_id": "1d5ca99f-1c69-4a05-a157-38cf4043d420",
       "procurement_reference": "2026-HHU-HEL/1054",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -25143,7 +25139,7 @@
       "procedure_id": "TenderNed:616857",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -25184,7 +25180,7 @@
       "notice_version": "01",
       "procedure_id": "c5116527-50ce-4294-a304-85fac6eddccc",
       "procurement_reference": "26-117 E",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [],
@@ -25327,7 +25323,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-27T07:01:40Z",
       "official_links": [
@@ -25374,7 +25370,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-27T07:01:34Z",
       "official_links": [],
@@ -25419,7 +25415,7 @@
       "notice_version": "01",
       "procedure_id": "03435b30-a075-4f65-953f-19eebbe45816",
       "procurement_reference": "AS 08 / 2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-10T03:26:16Z",
       "official_links": [],
@@ -25466,7 +25462,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-20T07:01:38Z",
       "official_links": [
@@ -25513,7 +25509,7 @@
       "notice_version": "01",
       "procedure_id": "020c12eb-3009-4e65-aadd-3b6a432dbc4b",
       "procurement_reference": "IHP-2026-042",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-04T03:23:40Z",
       "official_links": [],
@@ -25560,7 +25556,7 @@
       "notice_version": "01",
       "procedure_id": "0ec48909-79cd-416f-ba3f-4ab01d5eb6fd",
       "procurement_reference": "Z.42C-Z0282#0320",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-18T03:10:42Z",
       "official_links": [],
@@ -25605,7 +25601,7 @@
       "notice_version": "01",
       "procedure_id": "0ea85c3d-aafd-4f2d-838a-f7dadc48f6ee",
       "procurement_reference": "Z-231-2026-L-00025",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-02T03:24:17Z",
       "official_links": [],
@@ -25793,7 +25789,7 @@
       "procedure_id": "TenderNed:581745",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -25834,7 +25830,7 @@
       "procedure_id": "TenderNed:619524",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -25875,7 +25871,7 @@
       "procedure_id": "TenderNed:618895",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -25916,7 +25912,7 @@
       "procedure_id": "TenderNed:606348",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -25957,7 +25953,7 @@
       "procedure_id": "TenderNed:606348",
       "procurement_reference": null,
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -26084,7 +26080,7 @@
       "notice_version": "01",
       "procedure_id": null,
       "procurement_reference": "HWW-BEK-2026-212-0008",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-21T15:42:04Z",
       "official_links": [],
@@ -26129,7 +26125,7 @@
       "notice_version": "01",
       "procedure_id": null,
       "procurement_reference": "HWW-BEK-2026-212-0008",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-26T03:20:14Z",
       "official_links": [],
@@ -26262,7 +26258,7 @@
       "notice_version": "01",
       "procedure_id": null,
       "procurement_reference": "2026_17_01",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16",
       "official_links": [
@@ -26313,7 +26309,7 @@
       "notice_version": "01",
       "procedure_id": null,
       "procurement_reference": "2026_17_01",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-16T03:10:06Z",
       "official_links": [
@@ -26401,7 +26397,7 @@
       "procedure_id": "TenderNed:603519",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -26442,7 +26438,7 @@
       "notice_version": "01",
       "procedure_id": "db403b95-e5aa-4b64-bb18-51181d47e103",
       "procurement_reference": "Ex-Ante 20261210",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-12T14:06:04Z",
       "official_links": [],
@@ -26487,7 +26483,7 @@
       "procedure_id": "SIMAP:d7763675-af7f-4aa4-aaa1-cae11e8b2f6f",
       "procurement_reference": "47508",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -26533,7 +26529,7 @@
       "procedure_id": "SIMAP:efec3241-0d90-41da-b3c3-129ff60050a2",
       "procurement_reference": "45052",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -26579,7 +26575,7 @@
       "notice_version": "01",
       "procedure_id": "776bee34-6810-474e-a518-95a6edb0d86e",
       "procurement_reference": "2026_11_0533",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-06T03:22:55Z",
       "official_links": [],
@@ -26624,7 +26620,7 @@
       "notice_version": "01",
       "procedure_id": "776bee34-6810-474e-a518-95a6edb0d86e",
       "procurement_reference": "2026_11_0533",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-26T03:22:23Z",
       "official_links": [],
@@ -26651,7 +26647,7 @@
       "buyer": "Zentrale Beschaffungsstelle Kanton Basel-Landschaft",
       "country": "CH",
       "region": null,
-      "description": " Betriebseinrichtung Automatisation und Pneumatik ",
+      "description": "",
       "publication_date": "2026-12-09",
       "deadline": null,
       "budget_amount": null,
@@ -26660,7 +26656,7 @@
       "priority": "P3",
       "match_score": 20,
       "matched_products": [],
-      "verification_status": "官方公开来源；技术规格待复核",
+      "verification_status": "SIMAP 官方索引；详情访问失败，截止待核实",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-17",
       "status": "待核实",
@@ -26669,7 +26665,7 @@
       "procedure_id": "SIMAP:d033ee60-cbfb-4bd0-ba9b-c430790f2c45",
       "procurement_reference": "48369",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -26686,8 +26682,9 @@
       "publication_type": "direct_award",
       "lot_key": null,
       "canton": null,
-      "final_user": "Hochbauamt - Bau- und Umweltschutzdirektion Kanton Basel-Landschaft",
-      "source_unavailable": false
+      "final_user": null,
+      "detail_unavailable": true,
+      "source_unavailable": true
     },
     {
       "id": "TENDERNED:446600",
@@ -26713,7 +26710,7 @@
       "procedure_id": "TenderNed:621295",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -26754,7 +26751,7 @@
       "procedure_id": "SIMAP:8f37fcbe-749b-4c70-b2a0-943479692fbf",
       "procurement_reference": "49062",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -26798,7 +26795,7 @@
       "notice_version": "01",
       "procedure_id": "21d5a98e-0145-43c6-bafd-d18f4f6e74e2",
       "procurement_reference": "NFW_405.0",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-01T08:54:05Z",
       "official_links": [],
@@ -26932,7 +26929,7 @@
       "procedure_id": null,
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -26974,7 +26971,7 @@
       "procedure_id": "SIMAP:428a0746-7ef9-447b-91e6-7428fa3b2e65",
       "procurement_reference": "47576",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -27018,7 +27015,7 @@
       "notice_version": "01",
       "procedure_id": "275ce72a-f8ff-4cc1-9eaf-9e6a9f164cd5",
       "procurement_reference": "25-28478",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-27T03:06:08Z",
       "official_links": [],
@@ -27065,7 +27062,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-13T07:01:15Z",
       "official_links": [
@@ -27294,7 +27291,7 @@
       "notice_version": "01",
       "procedure_id": "59cace02-2e29-4eb8-8d0b-e3af68e36c56",
       "procurement_reference": "Z42-2026-0018 Los 2",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-01T15:08:04Z",
       "official_links": [],
@@ -27339,7 +27336,7 @@
       "procedure_id": "TenderNed:614031",
       "procurement_reference": null,
       "notice_stage": "notice",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -27380,7 +27377,7 @@
       "procedure_id": "TenderNed:614031",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -27421,7 +27418,7 @@
       "procedure_id": "ab734d6a-5484-4dc5-9a0a-ac7abbc5cc42",
       "procurement_reference": "E-2023-10",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://svdgmbh.vemap.com",
         "https://www.vemap.com"
@@ -27466,7 +27463,7 @@
       "notice_version": "01",
       "procedure_id": "8603bfc2-f1a0-47a7-a530-5f45be64d76c",
       "procurement_reference": "66/26/0031",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-26T03:20:05Z",
       "official_links": [],
@@ -27511,7 +27508,7 @@
       "notice_version": "02",
       "procedure_id": "59201f77-8d33-421a-9f98-8eb1ba012bb4",
       "procurement_reference": "050-L-EV/2026",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-10T03:26:39Z",
       "official_links": [],
@@ -27601,7 +27598,7 @@
       "notice_version": "01",
       "procedure_id": "68ad50e9-0da2-47ff-951d-57d06f2e3b0b",
       "procurement_reference": "472.X.26.156",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-29T14:24:05Z",
       "official_links": [],
@@ -27646,7 +27643,7 @@
       "procedure_id": null,
       "procurement_reference": "SBO 2026 175",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -27689,7 +27686,7 @@
       "procedure_id": "e2694bc8-c7fb-4470-a362-87585a01d026",
       "procurement_reference": "EK-2026/090",
       "notice_stage": "planned",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://kabeg.vemap.com",
         "https://www.vemap.com"
@@ -27736,7 +27733,7 @@
       "notice_version": "01",
       "procedure_id": "0ca29c98-7ba9-4f85-95f6-357f63fcb6a8",
       "procurement_reference": "2026-RPTU-2163",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-01T03:24:06Z",
       "official_links": [],
@@ -27783,7 +27780,7 @@
       "notice_version": "01",
       "procedure_id": "8c555447-ae9b-45be-8c36-03681e8a18c7",
       "procurement_reference": "2026-24-11",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-27T03:10:53Z",
       "official_links": [],
@@ -27873,7 +27870,7 @@
       "procedure_id": "SIMAP:df7ac44b-f1b5-41a3-827b-efbbec232353",
       "procurement_reference": "44932",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -27917,7 +27914,7 @@
       "notice_version": "01",
       "procedure_id": "e2be74eb-fd9b-4335-9b10-e58150fb4929",
       "procurement_reference": "IHP-2026-045",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-04T03:22:43Z",
       "official_links": [],
@@ -27964,7 +27961,7 @@
       "procedure_id": null,
       "procurement_reference": "BVG00092704",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -27984,6 +27981,51 @@
       "source_label": "NRW 州采购平台",
       "procedure_type": "ex post veröffentlichung",
       "source_unavailable": false
+    },
+    {
+      "id": "SIMAP:0d109750-ea45-4590-b426-1daaa2dc2ca0",
+      "title": "Solutions automatisées de lavage et de désinfection aux HUG et à l’HDL",
+      "buyer": "Centrale d'achats et d'ingénierie biomédicale Vaud-Genève (CAIB)",
+      "country": "CH",
+      "region": null,
+      "description": "",
+      "publication_date": "2026-09-24",
+      "deadline": null,
+      "budget_amount": null,
+      "budget_currency": null,
+      "source_url": "https://www.simap.ch/de/project-detail/c27d0ad6-0c42-470e-96d3-62a661c0b9ae",
+      "priority": "P3",
+      "match_score": 20,
+      "matched_products": [],
+      "verification_status": "SIMAP 官方索引；详情访问失败，截止待核实",
+      "first_seen": "2026-11-04",
+      "last_seen": "2026-12-17",
+      "status": "待核实",
+      "source": "SIMAP",
+      "notice_id": "0d109750-ea45-4590-b426-1daaa2dc2ca0",
+      "procedure_id": "SIMAP:c27d0ad6-0c42-470e-96d3-62a661c0b9ae:lot:8b0c2812-3906-49df-987f-64014c07c4c3",
+      "procurement_reference": "43882",
+      "notice_stage": "notice",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
+      "official_links": [],
+      "deadline_source": null,
+      "match_reasons": [
+        "仅涉及自动化，需先确认是否包含机器人采购"
+      ],
+      "institution_type": "other",
+      "institution_label": "其他／待确认",
+      "education_research": false,
+      "institution_evidence": [],
+      "procurement_for_education": false,
+      "institution_relation": "未发现明确教育科研机构线索",
+      "lead_priority": "C",
+      "lead_reason": "暂未识别目标机构；不代表没有采购能力",
+      "publication_type": "tender",
+      "lot_key": "8b0c2812-3906-49df-987f-64014c07c4c3",
+      "canton": "VD",
+      "final_user": null,
+      "detail_unavailable": true,
+      "source_unavailable": true
     },
     {
       "id": "BKMS:6fda7ba9-c01d-4fdb-ad90-0441b5f43c8e:01",
@@ -28009,7 +28051,7 @@
       "notice_version": "01",
       "procedure_id": "e483d117-636b-4256-8f23-d21d682c0ab2",
       "procurement_reference": "#5038-401450",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-25T03:23:19Z",
       "official_links": [],
@@ -28191,7 +28233,7 @@
       "procedure_id": "TenderNed:626590",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -28232,7 +28274,7 @@
       "notice_version": "01",
       "procedure_id": "96ed0066-7f15-4d5a-8da2-bc856f8300f4",
       "procurement_reference": "E83222657",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-01T03:24:31Z",
       "official_links": [],
@@ -28323,7 +28365,7 @@
       "procedure_id": "TenderNed:630177",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -28364,7 +28406,7 @@
       "procedure_id": "TenderNed:622830",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -28405,7 +28447,7 @@
       "notice_version": "01",
       "procedure_id": "37063297-0296-433d-82a5-9b0b3ded491f",
       "procurement_reference": "PR1200292-3240-W",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-10T03:26:19Z",
       "official_links": [],
@@ -28452,7 +28494,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-06T07:00:30Z",
       "official_links": [
@@ -28499,7 +28541,7 @@
       "procedure_id": "331bce0a-81d1-4e25-be01-4ff9953a1243",
       "procurement_reference": "2026/14",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://ooeg.vemap.com",
         "https://www.vemap.com"
@@ -28546,7 +28588,7 @@
       "notice_version": "01",
       "procedure_id": "d7fc39d8-6864-478f-865b-54d45b59e212",
       "procurement_reference": "IIC-2026-0042",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-03T03:09:09Z",
       "official_links": [],
@@ -28593,7 +28635,7 @@
       "procedure_id": "TenderNed:614584",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -28634,7 +28676,7 @@
       "procedure_id": "TenderNed:557234",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -28675,7 +28717,7 @@
       "procedure_id": "TenderNed:626524",
       "procurement_reference": null,
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [],
       "deadline_source": null,
       "match_reasons": [
@@ -28716,7 +28758,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-04T07:02:48Z",
       "official_links": [
@@ -28763,7 +28805,7 @@
       "notice_version": "01",
       "procedure_id": "01d40b7a-4d40-4411-a3e4-2d8c0e494104",
       "procurement_reference": "2026-6610-0001",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-18T03:10:37Z",
       "official_links": [],
@@ -28808,7 +28850,7 @@
       "notice_version": "01",
       "procedure_id": "ae258de6-0ea8-4639-beb8-a82b09db2653",
       "procurement_reference": "#8587-729058",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-15T10:02:04Z",
       "official_links": [],
@@ -28898,7 +28940,7 @@
       "procedure_id": "99c7a8d5-d1cb-4ea9-a97b-e6e6785bcab3",
       "procurement_reference": "Z_2026_098",
       "notice_stage": "result",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "official_links": [
         "https://www.viennaairport.com",
         "https://www.bvwg.gv.at/"
@@ -28988,7 +29030,7 @@
       "notice_version": "01",
       "procedure_id": "f7b0ce93-5577-4568-90f7-2ccad5fc8538",
       "procurement_reference": "# 26/26",
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-27T03:06:34Z",
       "official_links": [],
@@ -29033,7 +29075,7 @@
       "notice_version": "01",
       "procedure_id": "fa03ff0b-a2a1-4353-9682-480cc403c820",
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-12-13T12:10:04Z",
       "official_links": [],
@@ -29078,7 +29120,7 @@
       "notice_version": "1",
       "procedure_id": null,
       "procurement_reference": null,
-      "collected_at": "2026-12-17T11:18:15.172808+00:00",
+      "collected_at": "2026-12-17T20:51:08.908416+00:00",
       "deadlines": [],
       "publication_timestamp": "2026-11-03T07:01:23Z",
       "official_links": [
