@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-18T10:50:57.819726+00:00",
+  "scanned_at": "2026-12-18T16:31:14.438631+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -110,7 +110,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-19",
-      "scanned_notices": 7476,
+      "scanned_notices": 7491,
       "accepted_notices": 78,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
@@ -137,23 +137,19 @@
       "accepted_notices": 32,
       "detail_errors": [
         {
-          "publication_id": "01b4d86c-e365-444d-a219-3294ae17a511",
+          "publication_id": "d4b566d6-2c59-48ec-be71-bd0acd8777a2",
           "error": "URLError"
         },
         {
-          "publication_id": "b1f72088-9661-4174-bb8e-47acee9c5897",
+          "publication_id": "e94bae48-a957-4d7a-9880-b687e06b747e",
           "error": "URLError"
         },
         {
-          "publication_id": "da380bd4-d084-4efa-b909-3533251c1ad2",
+          "publication_id": "d12f908c-88e0-4fcf-8d0d-8c574ff73da1",
           "error": "URLError"
         },
         {
-          "publication_id": "1fe48e59-e6f5-4fd1-8176-017403bc8c67",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "dbabd7f3-ce2c-49d2-a116-c33fa7cb8167",
+          "publication_id": "8dbe6d23-9ca6-443c-930d-175fd03aecd2",
           "error": "URLError"
         }
       ],
@@ -164,19 +160,19 @@
   },
   "errors": [],
   "new_items_fetched": 368,
-  "active_count": 60,
+  "active_count": 59,
   "history_count": 629,
   "project_count": 504,
   "phase_counts": {
-    "history": 412,
+    "history": 413,
     "planned": 21,
-    "active": 60,
+    "active": 59,
     "unknown": 11
   },
-  "education_active_count": 17,
+  "education_active_count": 16,
   "feeds_enabled": 12,
   "country_counts": {
-    "DE": 46,
+    "DE": 45,
     "NL": 8,
     "CH": 4,
     "AT": 2
