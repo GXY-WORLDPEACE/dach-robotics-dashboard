@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-17T20:51:08.908416+00:00",
+  "checked_at": "2026-12-18T10:50:57.819726+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
     {
       "code": "DE",
       "name": "德国",
-      "active_count": 45,
-      "education_active_count": 13,
+      "active_count": 46,
+      "education_active_count": 14,
       "connected_sources": [
         "DE_NRW",
         "DE_RUHR",
@@ -39,7 +39,7 @@
     {
       "code": "CH",
       "name": "瑞士",
-      "active_count": 3,
+      "active_count": 4,
       "education_active_count": 2,
       "connected_sources": [
         "TED",
@@ -52,7 +52,7 @@
     {
       "code": "NL",
       "name": "荷兰",
-      "active_count": 9,
+      "active_count": 8,
       "education_active_count": 1,
       "connected_sources": [
         "TED",
@@ -87,8 +87,8 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1188,
-      "accepted_notices": 23,
+      "scanned_notices": 1214,
+      "accepted_notices": 22,
       "unsupported_schema_notices": 0
     },
     {
@@ -128,7 +128,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 551,
+      "scanned_notices": 555,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0
     },
@@ -142,7 +142,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1033,
+      "scanned_notices": 1038,
       "accepted_notices": 2,
       "unsupported_schema_notices": 0
     },
@@ -170,7 +170,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 270,
+      "scanned_notices": 280,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0
     },
@@ -187,8 +187,8 @@
       "enabled": true,
       "scope": "欧盟级公开公告；不能替代国家／地方未上报公告",
       "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261217 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
-      "api_results": 45,
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261218 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "api_results": 46,
       "accepted": 14,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
     },
@@ -204,8 +204,8 @@
         "2026-11",
         "2026-12"
       ],
-      "scanned_notices": 33279,
-      "accepted_notices": 195,
+      "scanned_notices": 34081,
+      "accepted_notices": 199,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
     },
@@ -229,7 +229,7 @@
       "scope": "SIMAP 公开公告，覆盖申报的联邦／州／市项目；不含未公开采购",
       "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-09-18",
+      "window_start": "2026-09-19",
       "search_terms": [
         "robot",
         "cobot",
@@ -244,88 +244,28 @@
         "automazione"
       ],
       "scanned_hits": 123,
-      "unique_publications": 89,
-      "accepted_notices": 31,
+      "unique_publications": 93,
+      "accepted_notices": 32,
       "detail_errors": [
         {
-          "publication_id": "ab1e01e1-d4c4-45d0-89f7-1be54c15b203",
+          "publication_id": "01b4d86c-e365-444d-a219-3294ae17a511",
           "error": "URLError"
         },
         {
-          "publication_id": "22dc24bd-9fca-479c-b52b-5db2b236762f",
+          "publication_id": "b1f72088-9661-4174-bb8e-47acee9c5897",
           "error": "URLError"
         },
         {
-          "publication_id": "cba354cf-1770-401a-93e1-1e4b5816dc56",
+          "publication_id": "da380bd4-d084-4efa-b909-3533251c1ad2",
           "error": "URLError"
         },
         {
-          "publication_id": "0c21e3e6-4222-4678-b72a-659c37c34908",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "fd510695-6f2e-4888-b30b-f06cea586725",
+          "publication_id": "1fe48e59-e6f5-4fd1-8176-017403bc8c67",
           "error": "URLError"
         },
         {
           "publication_id": "dbabd7f3-ce2c-49d2-a116-c33fa7cb8167",
           "error": "URLError"
-        },
-        {
-          "publication_id": "282632f7-b227-4d45-a3ee-e3633ab6b603",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "26063a16-b304-4c13-bfab-02c9efb7bada",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "e7f2c706-775b-4512-9ba6-4bb8ec1a7817",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "87791d29-3d9f-4618-b53e-b81f0a632bee",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "f90453d4-0b06-443f-82b0-1fac3599a352",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "f9d19b60-9d3a-4066-904c-e4b817a744b2",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "3c783e77-da9f-45e7-81b5-43b9a907069f",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "0d109750-ea45-4590-b426-1daaa2dc2ca0",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "21c9dae0-ccde-4859-872a-396985e4f083",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "424e874f-a1ac-4817-b469-67521343d890",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "5c96c928-cfd4-4e82-a4bc-7e0e9908f623",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "b30a9403-76dd-473c-a525-aaeb77e6c8ee",
-          "error": "TimeoutError"
         }
       ],
       "detail_time_budget_seconds": 600,
@@ -346,8 +286,8 @@
         "automatisierung",
         "automation"
       ],
-      "window_start": "2026-09-18",
-      "scanned_hits": 73,
+      "window_start": "2026-09-19",
+      "scanned_hits": 72,
       "unique_detail_pages": 18,
       "accepted_notices": 18,
       "detail_errors": []
@@ -360,8 +300,8 @@
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购",
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-09-18",
-      "scanned_notices": 7443,
+      "window_start": "2026-09-19",
+      "scanned_notices": 7476,
       "accepted_notices": 78,
       "license": "CC0"
     },
