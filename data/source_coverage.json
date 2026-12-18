@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T16:31:14.438631+00:00",
+  "checked_at": "2026-12-18T20:51:37.781157+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -39,7 +39,7 @@
     {
       "code": "CH",
       "name": "瑞士",
-      "active_count": 4,
+      "active_count": 3,
       "education_active_count": 2,
       "connected_sources": [
         "TED",
@@ -248,20 +248,88 @@
       "accepted_notices": 32,
       "detail_errors": [
         {
-          "publication_id": "d4b566d6-2c59-48ec-be71-bd0acd8777a2",
+          "publication_id": "d3879314-d01e-4862-b512-2101dca0083f",
           "error": "URLError"
         },
         {
-          "publication_id": "e94bae48-a957-4d7a-9880-b687e06b747e",
+          "publication_id": "9045a4f7-eed0-41aa-bd2a-6e6f3d53126b",
           "error": "URLError"
         },
         {
-          "publication_id": "d12f908c-88e0-4fcf-8d0d-8c574ff73da1",
+          "publication_id": "7a7359c5-02dc-4562-8942-271e486b9438",
           "error": "URLError"
         },
         {
-          "publication_id": "8dbe6d23-9ca6-443c-930d-175fd03aecd2",
+          "publication_id": "7b63ad5d-5b1a-4323-beb2-5a33d3b367a3",
           "error": "URLError"
+        },
+        {
+          "publication_id": "cff1f746-0df1-433e-afd2-2b4cbb2c41d3",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "1b54a88a-6058-4663-9b85-75d7b772978c",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "2eb2ba4f-c30f-46c9-abc7-6a4b8ce32ee8",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "614544a3-e2af-4fce-a9d8-e43a4b1cc4ed",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "3fbf1357-740a-4732-a651-24df37ff9302",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "f90453d4-0b06-443f-82b0-1fac3599a352",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "b9f6fde2-feca-4452-accb-1e48a1667ea1",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "f9d19b60-9d3a-4066-904c-e4b817a744b2",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
+          "error": "TimeoutError"
+        },
+        {
+          "publication_id": "3c783e77-da9f-45e7-81b5-43b9a907069f",
+          "error": "TimeoutError"
+        },
+        {
+          "publication_id": "0d109750-ea45-4590-b426-1daaa2dc2ca0",
+          "error": "TimeoutError"
+        },
+        {
+          "publication_id": "21c9dae0-ccde-4859-872a-396985e4f083",
+          "error": "TimeoutError"
+        },
+        {
+          "publication_id": "424e874f-a1ac-4817-b469-67521343d890",
+          "error": "TimeoutError"
+        },
+        {
+          "publication_id": "5c96c928-cfd4-4e82-a4bc-7e0e9908f623",
+          "error": "TimeoutError"
+        },
+        {
+          "publication_id": "b30a9403-76dd-473c-a525-aaeb77e6c8ee",
+          "error": "TimeoutError"
         }
       ],
       "detail_time_budget_seconds": 600,
@@ -297,7 +365,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-19",
-      "scanned_notices": 7491,
+      "scanned_notices": 7495,
       "accepted_notices": 78,
       "license": "CC0"
     },
