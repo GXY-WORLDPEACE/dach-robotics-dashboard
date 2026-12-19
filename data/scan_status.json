@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-19T15:38:05.124522+00:00",
+  "scanned_at": "2026-12-19T19:58:40.024755+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -9,19 +9,19 @@
       "status": "blocked",
       "note": "已识别公开站点搜索接口；匿名请求返回 HTTP 403，未使用凭证或绕过限制"
     },
-    "TED": {
-      "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261219 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
-      "api_results": 46,
-      "accepted": 14,
-      "endpoint": "https://api.ted.europa.eu/v3/notices/search"
-    },
     "DFG": {
       "status": "connected",
       "endpoint": "https://bieterportal.dfg.de/?l=1",
       "scanned_rows": 11,
       "accepted_notices": 0,
       "note": "当前公开列表；发布时间如未公开则留空"
+    },
+    "TED": {
+      "status": "connected",
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261219 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "api_results": 46,
+      "accepted": 14,
+      "endpoint": "https://api.ted.europa.eu/v3/notices/search"
     },
     "BKMS": {
       "status": "connected",
@@ -110,7 +110,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-20",
-      "scanned_notices": 7485,
+      "scanned_notices": 7494,
       "accepted_notices": 78,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
@@ -134,10 +134,18 @@
       ],
       "scanned_hits": 127,
       "unique_publications": 95,
-      "accepted_notices": 32,
+      "accepted_notices": 33,
       "detail_errors": [
         {
-          "publication_id": "a91a6b3f-3a99-440a-a0df-cbf4d170bcd6",
+          "publication_id": "9045a4f7-eed0-41aa-bd2a-6e6f3d53126b",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "da380bd4-d084-4efa-b909-3533251c1ad2",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "282632f7-b227-4d45-a3ee-e3633ab6b603",
           "error": "URLError"
         }
       ],
@@ -147,7 +155,7 @@
     }
   },
   "errors": [],
-  "new_items_fetched": 374,
+  "new_items_fetched": 375,
   "active_count": 58,
   "history_count": 638,
   "project_count": 511,
