@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-19T10:22:26.198937+00:00",
+  "scanned_at": "2026-12-19T15:38:05.124522+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -110,8 +110,8 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-20",
-      "scanned_notices": 7464,
-      "accepted_notices": 77,
+      "scanned_notices": 7485,
+      "accepted_notices": 78,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
     },
@@ -134,107 +134,11 @@
       ],
       "scanned_hits": 127,
       "unique_publications": 95,
-      "accepted_notices": 33,
+      "accepted_notices": 32,
       "detail_errors": [
         {
-          "publication_id": "d4b566d6-2c59-48ec-be71-bd0acd8777a2",
+          "publication_id": "a91a6b3f-3a99-440a-a0df-cbf4d170bcd6",
           "error": "URLError"
-        },
-        {
-          "publication_id": "0375ee9d-e860-4ea2-9e95-f4faca7f7c59",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "7d75d1e1-1337-45df-a910-4b0b29a6c5ed",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "7db07ca0-cb6f-4209-87ac-b27d94e76cc5",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "ae5ff303-34b7-4512-9f0e-c4a0d23134db",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "957899cb-c4a3-471e-bdf1-683d94cfc580",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "360a9e35-5592-4083-af24-369f87bac9cd",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "87791d29-3d9f-4618-b53e-b81f0a632bee",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "bf395566-982e-4c7f-8cfd-32f8e46deef2",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "34b84774-db4d-4818-8cb2-fb4681dda679",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "11ad4516-9868-4c5a-b795-c9aa5a5aa9e6",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "63f7db0e-a6f5-40cd-a7d4-64eff90aed2b",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "c9824f94-3c35-484c-87e1-e02c5ffa424a",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "f90453d4-0b06-443f-82b0-1fac3599a352",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "b9f6fde2-feca-4452-accb-1e48a1667ea1",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "f9d19b60-9d3a-4066-904c-e4b817a744b2",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "3c783e77-da9f-45e7-81b5-43b9a907069f",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "0d109750-ea45-4590-b426-1daaa2dc2ca0",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "21c9dae0-ccde-4859-872a-396985e4f083",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "424e874f-a1ac-4817-b469-67521343d890",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "5c96c928-cfd4-4e82-a4bc-7e0e9908f623",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "b30a9403-76dd-473c-a525-aaeb77e6c8ee",
-          "error": "TimeoutError"
         }
       ],
       "scope": "SIMAP 公开公告，覆盖申报的联邦／州／市项目；不含未公开采购",
@@ -245,13 +149,13 @@
   "errors": [],
   "new_items_fetched": 374,
   "active_count": 58,
-  "history_count": 637,
-  "project_count": 510,
+  "history_count": 638,
+  "project_count": 511,
   "phase_counts": {
-    "history": 418,
+    "history": 421,
     "planned": 21,
     "active": 58,
-    "unknown": 13
+    "unknown": 11
   },
   "education_active_count": 16,
   "feeds_enabled": 12,
