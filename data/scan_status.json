@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-20T15:53:23.406078+00:00",
+  "scanned_at": "2026-12-20T20:21:06.755021+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -110,7 +110,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-21",
-      "scanned_notices": 7522,
+      "scanned_notices": 7531,
       "accepted_notices": 77,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
@@ -137,19 +137,23 @@
       "accepted_notices": 33,
       "detail_errors": [
         {
-          "publication_id": "57095582-2e8b-4959-90a7-e90ffbf6826f",
+          "publication_id": "b1f72088-9661-4174-bb8e-47acee9c5897",
           "error": "URLError"
         },
         {
-          "publication_id": "9c4359a7-870b-48bf-8110-1fb31f17dcad",
+          "publication_id": "dbabd7f3-ce2c-49d2-a116-c33fa7cb8167",
           "error": "URLError"
         },
         {
-          "publication_id": "6a6a252b-3b4a-4889-9cea-9347db4c21f0",
+          "publication_id": "26063a16-b304-4c13-bfab-02c9efb7bada",
           "error": "URLError"
         },
         {
-          "publication_id": "cff1f746-0df1-433e-afd2-2b4cbb2c41d3",
+          "publication_id": "11ad4516-9868-4c5a-b795-c9aa5a5aa9e6",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "c9824f94-3c35-484c-87e1-e02c5ffa424a",
           "error": "URLError"
         }
       ],
