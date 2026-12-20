@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-20T10:28:26.592507+00:00",
+  "scanned_at": "2026-12-20T15:53:23.406078+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -9,19 +9,19 @@
       "status": "blocked",
       "note": "已识别公开站点搜索接口；匿名请求返回 HTTP 403，未使用凭证或绕过限制"
     },
-    "DFG": {
-      "status": "connected",
-      "endpoint": "https://bieterportal.dfg.de/?l=1",
-      "scanned_rows": 11,
-      "accepted_notices": 0,
-      "note": "当前公开列表；发布时间如未公开则留空"
-    },
     "TED": {
       "status": "connected",
       "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261220 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
       "api_results": 46,
       "accepted": 14,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
+    },
+    "DFG": {
+      "status": "connected",
+      "endpoint": "https://bieterportal.dfg.de/?l=1",
+      "scanned_rows": 11,
+      "accepted_notices": 0,
+      "note": "当前公开列表；发布时间如未公开则留空"
     },
     "BKMS": {
       "status": "connected",
@@ -110,7 +110,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-21",
-      "scanned_notices": 7470,
+      "scanned_notices": 7522,
       "accepted_notices": 77,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
@@ -137,51 +137,19 @@
       "accepted_notices": 33,
       "detail_errors": [
         {
-          "publication_id": "6bfe80f3-7368-4919-9a5b-98756aa6d27b",
+          "publication_id": "57095582-2e8b-4959-90a7-e90ffbf6826f",
           "error": "URLError"
         },
         {
-          "publication_id": "2df6d708-884d-4fe4-ae57-39eb9cb1e2f5",
+          "publication_id": "9c4359a7-870b-48bf-8110-1fb31f17dcad",
           "error": "URLError"
         },
         {
-          "publication_id": "d97a6a62-3d76-43b8-b3c5-580879de31bd",
+          "publication_id": "6a6a252b-3b4a-4889-9cea-9347db4c21f0",
           "error": "URLError"
         },
         {
-          "publication_id": "cba354cf-1770-401a-93e1-1e4b5816dc56",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "0c21e3e6-4222-4678-b72a-659c37c34908",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "7d75d1e1-1337-45df-a910-4b0b29a6c5ed",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "f90453d4-0b06-443f-82b0-1fac3599a352",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "b9f6fde2-feca-4452-accb-1e48a1667ea1",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "f9d19b60-9d3a-4066-904c-e4b817a744b2",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
+          "publication_id": "cff1f746-0df1-433e-afd2-2b4cbb2c41d3",
           "error": "URLError"
         }
       ],
