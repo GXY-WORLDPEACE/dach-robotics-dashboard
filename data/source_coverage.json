@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-21T12:24:31.569869+00:00",
+  "checked_at": "2026-12-21T23:18:36.817278+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
     {
       "code": "DE",
       "name": "德国",
-      "active_count": 44,
+      "active_count": 43,
       "education_active_count": 12,
       "connected_sources": [
         "DE_NRW",
@@ -87,8 +87,8 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1253,
-      "accepted_notices": 20,
+      "scanned_notices": 1267,
+      "accepted_notices": 21,
       "unsupported_schema_notices": 0
     },
     {
@@ -101,7 +101,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 847,
+      "scanned_notices": 852,
       "accepted_notices": 3,
       "unsupported_schema_notices": 0
     },
@@ -128,7 +128,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 553,
+      "scanned_notices": 549,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0
     },
@@ -170,7 +170,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 281,
+      "scanned_notices": 286,
       "accepted_notices": 0,
       "unsupported_schema_notices": 0
     },
@@ -187,7 +187,7 @@
       "enabled": true,
       "scope": "欧盟级公开公告；不能替代国家／地方未上报公告",
       "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261221 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261222 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
       "api_results": 53,
       "accepted": 17,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
@@ -204,7 +204,7 @@
         "2026-11",
         "2026-12"
       ],
-      "scanned_notices": 35975,
+      "scanned_notices": 36051,
       "accepted_notices": 215,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
@@ -248,15 +248,11 @@
       "accepted_notices": 32,
       "detail_errors": [
         {
-          "publication_id": "e5ec8db1-b2cd-4d06-8f9a-801eb22925ee",
+          "publication_id": "2c132bad-bb41-4214-bdd9-ab4146effff9",
           "error": "URLError"
         },
         {
-          "publication_id": "360a9e35-5592-4083-af24-369f87bac9cd",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "57095582-2e8b-4959-90a7-e90ffbf6826f",
+          "publication_id": "b30a9403-76dd-473c-a525-aaeb77e6c8ee",
           "error": "URLError"
         }
       ],
@@ -293,7 +289,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-22",
-      "scanned_notices": 7495,
+      "scanned_notices": 7500,
       "accepted_notices": 74,
       "license": "CC0"
     },
