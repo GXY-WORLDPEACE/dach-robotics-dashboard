@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-21T23:18:36.817278+00:00",
+  "scanned_at": "2026-12-22T12:12:16.351104+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -12,33 +12,28 @@
     "DFG": {
       "status": "connected",
       "endpoint": "https://bieterportal.dfg.de/?l=1",
-      "scanned_rows": 10,
+      "scanned_rows": 9,
       "accepted_notices": 0,
       "note": "当前公开列表；发布时间如未公开则留空"
     },
     "TED": {
       "status": "connected",
       "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261222 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
-      "api_results": 53,
+      "api_results": 55,
       "accepted": 17,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
     },
-    "USP": {
+    "BKMS": {
       "status": "connected",
-      "endpoint": "https://ausschreibungen.usp.gv.at/at.gv.bmdw.eproc-p/public/tenderlist",
-      "search_terms": [
-        "robot",
-        "cobot",
-        "manipulator",
-        "automatisierung",
-        "automation"
+      "endpoint": "https://oeffentlichevergabe.de/api/notice-exports",
+      "months": [
+        "2026-11",
+        "2026-12"
       ],
-      "window_start": "2026-09-22",
-      "scanned_hits": 72,
-      "unique_detail_pages": 18,
-      "accepted_notices": 18,
-      "detail_errors": [],
-      "scope": "USP 公开汇总最近 90 天；以各发布单位申报内容为准，非未公开采购"
+      "scanned_notices": 36051,
+      "accepted_notices": 215,
+      "license": "CC0",
+      "export_available_through": "previous day Europe/Berlin"
     },
     "DE_NRW": {
       "status": "connected",
@@ -67,14 +62,22 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
     },
-    "DE_WESTFALEN": {
+    "USP": {
       "status": "connected",
-      "endpoint": "https://www.vergabe-westfalen.de/VMPSatellite/opendata?id=d5a5e23b-5059-4a2d-9c2f-409de53790f6",
-      "scanned_notices": 1052,
-      "accepted_notices": 2,
-      "unsupported_schema_notices": 0,
-      "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
-      "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
+      "endpoint": "https://ausschreibungen.usp.gv.at/at.gv.bmdw.eproc-p/public/tenderlist",
+      "search_terms": [
+        "robot",
+        "cobot",
+        "manipulator",
+        "automatisierung",
+        "automation"
+      ],
+      "window_start": "2026-09-23",
+      "scanned_hits": 72,
+      "unique_detail_pages": 18,
+      "accepted_notices": 18,
+      "detail_errors": [],
+      "scope": "USP 公开汇总最近 90 天；以各发布单位申报内容为准，非未公开采购"
     },
     "DE_KOELN": {
       "status": "connected",
@@ -85,17 +88,14 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
     },
-    "BKMS": {
+    "DE_WESTFALEN": {
       "status": "connected",
-      "endpoint": "https://oeffentlichevergabe.de/api/notice-exports",
-      "months": [
-        "2026-11",
-        "2026-12"
-      ],
-      "scanned_notices": 36051,
-      "accepted_notices": 215,
-      "license": "CC0",
-      "export_available_through": "previous day Europe/Berlin"
+      "endpoint": "https://www.vergabe-westfalen.de/VMPSatellite/opendata?id=d5a5e23b-5059-4a2d-9c2f-409de53790f6",
+      "scanned_notices": 1052,
+      "accepted_notices": 2,
+      "unsupported_schema_notices": 0,
+      "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
+      "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
     },
     "DE_AACHEN": {
       "status": "connected",
@@ -109,16 +109,16 @@
     "TENDERNED": {
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-09-22",
-      "scanned_notices": 7500,
-      "accepted_notices": 74,
+      "window_start": "2026-09-23",
+      "scanned_notices": 7465,
+      "accepted_notices": 71,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
     },
     "SIMAP": {
       "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-09-22",
+      "window_start": "2026-09-23",
       "search_terms": [
         "robot",
         "cobot",
@@ -132,16 +132,16 @@
         "automatisation",
         "automazione"
       ],
-      "scanned_hits": 125,
-      "unique_publications": 94,
+      "scanned_hits": 124,
+      "unique_publications": 93,
       "accepted_notices": 32,
       "detail_errors": [
         {
-          "publication_id": "2c132bad-bb41-4214-bdd9-ab4146effff9",
+          "publication_id": "34b84774-db4d-4818-8cb2-fb4681dda679",
           "error": "URLError"
         },
         {
-          "publication_id": "b30a9403-76dd-473c-a525-aaeb77e6c8ee",
+          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
           "error": "URLError"
         }
       ],
@@ -151,20 +151,20 @@
     }
   },
   "errors": [],
-  "new_items_fetched": 382,
-  "active_count": 57,
-  "history_count": 651,
+  "new_items_fetched": 379,
+  "active_count": 55,
+  "history_count": 652,
   "project_count": 521,
   "phase_counts": {
-    "history": 431,
+    "history": 433,
     "planned": 22,
-    "active": 57,
+    "active": 55,
     "unknown": 11
   },
-  "education_active_count": 15,
+  "education_active_count": 13,
   "feeds_enabled": 12,
   "country_counts": {
-    "DE": 43,
+    "DE": 41,
     "NL": 8,
     "CH": 4,
     "AT": 2
