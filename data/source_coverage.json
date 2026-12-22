@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T12:12:16.351104+00:00",
+  "checked_at": "2026-12-22T21:43:02.995939+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -16,7 +16,6 @@
         "DE_KOELN",
         "DE_AACHEN",
         "TED",
-        "BKMS",
         "DFG"
       ],
       "gaps": [
@@ -198,16 +197,8 @@
       "country": "DE",
       "enabled": true,
       "scope": "上月及本月，截止前一日，国家级已申报公告",
-      "status": "connected",
-      "endpoint": "https://oeffentlichevergabe.de/api/notice-exports",
-      "months": [
-        "2026-11",
-        "2026-12"
-      ],
-      "scanned_notices": 36051,
-      "accepted_notices": 215,
-      "license": "CC0",
-      "export_available_through": "previous day Europe/Berlin"
+      "status": "error",
+      "note": "保留上次成功数据，可能陈旧"
     },
     {
       "id": "DFG",
@@ -227,7 +218,7 @@
       "country": "CH",
       "enabled": true,
       "scope": "SIMAP 公开公告，覆盖申报的联邦／州／市项目；不含未公开采购",
-      "status": "partial",
+      "status": "connected",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
       "window_start": "2026-09-23",
       "search_terms": [
@@ -246,16 +237,7 @@
       "scanned_hits": 124,
       "unique_publications": 93,
       "accepted_notices": 32,
-      "detail_errors": [
-        {
-          "publication_id": "34b84774-db4d-4818-8cb2-fb4681dda679",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
-          "error": "URLError"
-        }
-      ],
+      "detail_errors": [],
       "detail_time_budget_seconds": 600,
       "reuse": "遵循 SIMAP 使用条件；不保存联系人及投标文件"
     },
@@ -289,7 +271,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-23",
-      "scanned_notices": 7465,
+      "scanned_notices": 7487,
       "accepted_notices": 71,
       "license": "CC0"
     },
