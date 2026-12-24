@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T11:58:52.027469+00:00",
+  "checked_at": "2026-12-24T21:41:56.245765+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -239,10 +239,10 @@
       ],
       "scanned_hits": 121,
       "unique_publications": 97,
-      "accepted_notices": 30,
+      "accepted_notices": 29,
       "detail_errors": [
         {
-          "publication_id": "4db2f55d-64ce-4223-8a43-2e785416b74f",
+          "publication_id": "f3f68e1b-e8b7-43c4-b890-223b0b12a065",
           "error": "URLError"
         }
       ],
@@ -279,7 +279,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-25",
-      "scanned_notices": 7537,
+      "scanned_notices": 7543,
       "accepted_notices": 71,
       "license": "CC0"
     },
