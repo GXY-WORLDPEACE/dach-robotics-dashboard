@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-24T21:41:56.245765+00:00",
+  "scanned_at": "2026-12-25T11:50:34.921937+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -9,19 +9,19 @@
       "status": "blocked",
       "note": "已识别公开站点搜索接口；匿名请求返回 HTTP 403，未使用凭证或绕过限制"
     },
-    "TED": {
-      "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261224 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
-      "api_results": 53,
-      "accepted": 16,
-      "endpoint": "https://api.ted.europa.eu/v3/notices/search"
-    },
     "DFG": {
       "status": "connected",
       "endpoint": "https://bieterportal.dfg.de/?l=1",
-      "scanned_rows": 8,
+      "scanned_rows": 9,
       "accepted_notices": 0,
       "note": "当前公开列表；发布时间如未公开则留空"
+    },
+    "TED": {
+      "status": "connected",
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261225 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "api_results": 53,
+      "accepted": 16,
+      "endpoint": "https://api.ted.europa.eu/v3/notices/search"
     },
     "BKMS": {
       "status": "connected",
@@ -30,8 +30,8 @@
         "2026-11",
         "2026-12"
       ],
-      "scanned_notices": 37743,
-      "accepted_notices": 223,
+      "scanned_notices": 38374,
+      "accepted_notices": 230,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
     },
@@ -39,7 +39,7 @@
       "status": "connected",
       "endpoint": "https://www.evergabe.nrw.de/VMPSatellite/opendata?id=0bb4c8bc-514f-49bf-a490-d93103c377f0",
       "scanned_notices": 1296,
-      "accepted_notices": 20,
+      "accepted_notices": 21,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
@@ -47,7 +47,7 @@
     "DE_RUHR": {
       "status": "connected",
       "endpoint": "https://www.vergabe.metropoleruhr.de/VMPSatellite/opendata?id=4985b1a5-d2e8-4611-a4c6-20694a130bb3",
-      "scanned_notices": 852,
+      "scanned_notices": 854,
       "accepted_notices": 4,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -63,8 +63,8 @@
         "automatisierung",
         "automation"
       ],
-      "window_start": "2026-09-25",
-      "scanned_hits": 70,
+      "window_start": "2026-09-26",
+      "scanned_hits": 69,
       "unique_detail_pages": 18,
       "accepted_notices": 18,
       "detail_errors": [],
@@ -73,8 +73,8 @@
     "DE_WESTFALEN": {
       "status": "connected",
       "endpoint": "https://www.vergabe-westfalen.de/VMPSatellite/opendata?id=d5a5e23b-5059-4a2d-9c2f-409de53790f6",
-      "scanned_notices": 1060,
-      "accepted_notices": 2,
+      "scanned_notices": 1062,
+      "accepted_notices": 3,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
@@ -91,8 +91,8 @@
     "TENDERNED": {
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-09-25",
-      "scanned_notices": 7543,
+      "window_start": "2026-09-26",
+      "scanned_notices": 7443,
       "accepted_notices": 71,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
@@ -108,7 +108,7 @@
     "SIMAP": {
       "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-09-25",
+      "window_start": "2026-09-26",
       "search_terms": [
         "robot",
         "cobot",
@@ -124,10 +124,58 @@
       ],
       "scanned_hits": 121,
       "unique_publications": 97,
-      "accepted_notices": 29,
+      "accepted_notices": 30,
       "detail_errors": [
         {
-          "publication_id": "f3f68e1b-e8b7-43c4-b890-223b0b12a065",
+          "publication_id": "713a97dc-95bf-4212-902c-32ec541406f5",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "5d4bf747-ac43-43eb-be6c-c5e228bd7597",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "d97a6a62-3d76-43b8-b3c5-580879de31bd",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "cba354cf-1770-401a-93e1-1e4b5816dc56",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "0c21e3e6-4222-4678-b72a-659c37c34908",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "7d75d1e1-1337-45df-a910-4b0b29a6c5ed",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "87791d29-3d9f-4618-b53e-b81f0a632bee",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "bf395566-982e-4c7f-8cfd-32f8e46deef2",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "34b84774-db4d-4818-8cb2-fb4681dda679",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "63f7db0e-a6f5-40cd-a7d4-64eff90aed2b",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "c9824f94-3c35-484c-87e1-e02c5ffa424a",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "f90453d4-0b06-443f-82b0-1fac3599a352",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
           "error": "URLError"
         }
       ],
@@ -140,22 +188,22 @@
     "DE_BLB: URLError: <urlopen error timed out>",
     "DE_AACHEN: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   ],
-  "new_items_fetched": 383,
-  "active_count": 58,
-  "history_count": 664,
-  "project_count": 527,
+  "new_items_fetched": 393,
+  "active_count": 60,
+  "history_count": 673,
+  "project_count": 531,
   "phase_counts": {
-    "history": 434,
+    "history": 435,
     "planned": 23,
-    "active": 58,
-    "unknown": 12
+    "active": 60,
+    "unknown": 13
   },
-  "education_active_count": 14,
+  "education_active_count": 13,
   "feeds_enabled": 10,
   "country_counts": {
-    "DE": 44,
+    "DE": 47,
     "NL": 8,
-    "CH": 4,
+    "CH": 3,
     "AT": 2
   }
 }
