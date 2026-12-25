@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-25T11:50:34.921937+00:00",
+  "scanned_at": "2026-12-25T21:42:46.635969+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -92,7 +92,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-26",
-      "scanned_notices": 7443,
+      "scanned_notices": 7455,
       "accepted_notices": 71,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
@@ -127,18 +127,6 @@
       "accepted_notices": 30,
       "detail_errors": [
         {
-          "publication_id": "713a97dc-95bf-4212-902c-32ec541406f5",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "5d4bf747-ac43-43eb-be6c-c5e228bd7597",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "d97a6a62-3d76-43b8-b3c5-580879de31bd",
-          "error": "URLError"
-        },
-        {
           "publication_id": "cba354cf-1770-401a-93e1-1e4b5816dc56",
           "error": "URLError"
         },
@@ -147,15 +135,15 @@
           "error": "URLError"
         },
         {
-          "publication_id": "7d75d1e1-1337-45df-a910-4b0b29a6c5ed",
+          "publication_id": "fd510695-6f2e-4888-b30b-f06cea586725",
           "error": "URLError"
         },
         {
-          "publication_id": "87791d29-3d9f-4618-b53e-b81f0a632bee",
+          "publication_id": "95dd082a-4b7c-4b9c-bf93-b313ed99448e",
           "error": "URLError"
         },
         {
-          "publication_id": "bf395566-982e-4c7f-8cfd-32f8e46deef2",
+          "publication_id": "35ddbf53-84d7-4f46-9030-272b6b52570f",
           "error": "URLError"
         },
         {
@@ -171,11 +159,19 @@
           "error": "URLError"
         },
         {
-          "publication_id": "f90453d4-0b06-443f-82b0-1fac3599a352",
+          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
           "error": "URLError"
         },
         {
-          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
+          "publication_id": "b9f6fde2-feca-4452-accb-1e48a1667ea1",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "5c96c928-cfd4-4e82-a4bc-7e0e9908f623",
           "error": "URLError"
         }
       ],
@@ -189,21 +185,21 @@
     "DE_AACHEN: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   ],
   "new_items_fetched": 393,
-  "active_count": 60,
+  "active_count": 61,
   "history_count": 673,
   "project_count": 531,
   "phase_counts": {
     "history": 435,
     "planned": 23,
-    "active": 60,
-    "unknown": 13
+    "active": 61,
+    "unknown": 12
   },
-  "education_active_count": 13,
+  "education_active_count": 14,
   "feeds_enabled": 10,
   "country_counts": {
     "DE": 47,
     "NL": 8,
-    "CH": 3,
+    "CH": 4,
     "AT": 2
   }
 }
