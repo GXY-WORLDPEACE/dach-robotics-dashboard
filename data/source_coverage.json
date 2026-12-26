@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T11:19:42.085788+00:00",
+  "checked_at": "2026-12-26T20:31:43.165023+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -246,7 +246,51 @@
           "error": "URLError"
         },
         {
-          "publication_id": "84c8d6ed-fcfc-4147-86d8-76b412e6ff9a",
+          "publication_id": "d97a6a62-3d76-43b8-b3c5-580879de31bd",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "fd510695-6f2e-4888-b30b-f06cea586725",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "1da32e70-d94c-4871-ae50-2fe54fef0940",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "95dd082a-4b7c-4b9c-bf93-b313ed99448e",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "7db07ca0-cb6f-4209-87ac-b27d94e76cc5",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "63f7db0e-a6f5-40cd-a7d4-64eff90aed2b",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "c9824f94-3c35-484c-87e1-e02c5ffa424a",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "f90453d4-0b06-443f-82b0-1fac3599a352",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "b9f6fde2-feca-4452-accb-1e48a1667ea1",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
           "error": "URLError"
         }
       ],
@@ -283,7 +327,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-27",
-      "scanned_notices": 7447,
+      "scanned_notices": 7467,
       "accepted_notices": 70,
       "license": "CC0"
     },
