@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-25T21:42:46.635969+00:00",
+  "scanned_at": "2026-12-26T11:19:42.085788+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -18,7 +18,7 @@
     },
     "TED": {
       "status": "connected",
-      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261225 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
+      "query": "buyer-country IN (DEU AUT CHE NLD BEL) AND form-type = competition AND deadline-receipt-tender-date-lot >= 20261226 AND (title-proc ~ robot* OR title-proc ~ cobot* OR title-proc ~ manipulator* OR title-proc ~ humanoid* OR title-proc ~ automatisierung* OR title-proc ~ automation* OR title-proc ~ automatisering* OR title-proc ~ automatisation* OR title-proc ~ teleoper* OR title-proc ~ quadrup* OR description-proc ~ robot* OR description-proc ~ cobot* OR description-proc ~ manipulator* OR description-proc ~ humanoid* OR description-proc ~ automatisierung* OR description-proc ~ automation* OR description-proc ~ automatisering* OR description-proc ~ automatisation* OR description-proc ~ teleoper* OR description-proc ~ quadrup*)",
       "api_results": 53,
       "accepted": 16,
       "endpoint": "https://api.ted.europa.eu/v3/notices/search"
@@ -30,7 +30,7 @@
         "2026-11",
         "2026-12"
       ],
-      "scanned_notices": 38374,
+      "scanned_notices": 38456,
       "accepted_notices": 230,
       "license": "CC0",
       "export_available_through": "previous day Europe/Berlin"
@@ -38,8 +38,8 @@
     "DE_NRW": {
       "status": "connected",
       "endpoint": "https://www.evergabe.nrw.de/VMPSatellite/opendata?id=0bb4c8bc-514f-49bf-a490-d93103c377f0",
-      "scanned_notices": 1296,
-      "accepted_notices": 21,
+      "scanned_notices": 1292,
+      "accepted_notices": 19,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
@@ -47,8 +47,8 @@
     "DE_RUHR": {
       "status": "connected",
       "endpoint": "https://www.vergabe.metropoleruhr.de/VMPSatellite/opendata?id=4985b1a5-d2e8-4611-a4c6-20694a130bb3",
-      "scanned_notices": 854,
-      "accepted_notices": 4,
+      "scanned_notices": 851,
+      "accepted_notices": 3,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
@@ -63,8 +63,8 @@
         "automatisierung",
         "automation"
       ],
-      "window_start": "2026-09-26",
-      "scanned_hits": 69,
+      "window_start": "2026-09-27",
+      "scanned_hits": 68,
       "unique_detail_pages": 18,
       "accepted_notices": 18,
       "detail_errors": [],
@@ -73,7 +73,7 @@
     "DE_WESTFALEN": {
       "status": "connected",
       "endpoint": "https://www.vergabe-westfalen.de/VMPSatellite/opendata?id=d5a5e23b-5059-4a2d-9c2f-409de53790f6",
-      "scanned_notices": 1062,
+      "scanned_notices": 1058,
       "accepted_notices": 3,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -88,18 +88,18 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
     },
-    "TENDERNED": {
-      "status": "connected",
-      "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
-      "window_start": "2026-09-26",
-      "scanned_notices": 7455,
-      "accepted_notices": 71,
-      "license": "CC0",
-      "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
-    },
     "DE_BLB": {
       "status": "error",
       "note": "保留上次成功数据，可能陈旧"
+    },
+    "TENDERNED": {
+      "status": "connected",
+      "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
+      "window_start": "2026-09-27",
+      "scanned_notices": 7447,
+      "accepted_notices": 70,
+      "license": "CC0",
+      "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
     },
     "DE_AACHEN": {
       "status": "error",
@@ -108,7 +108,7 @@
     "SIMAP": {
       "status": "partial",
       "endpoint": "https://www.simap.ch/api/publications/v2/project/project-search",
-      "window_start": "2026-09-26",
+      "window_start": "2026-09-27",
       "search_terms": [
         "robot",
         "cobot",
@@ -122,56 +122,16 @@
         "automatisation",
         "automazione"
       ],
-      "scanned_hits": 121,
-      "unique_publications": 97,
+      "scanned_hits": 120,
+      "unique_publications": 96,
       "accepted_notices": 30,
       "detail_errors": [
         {
-          "publication_id": "cba354cf-1770-401a-93e1-1e4b5816dc56",
+          "publication_id": "e5ec8db1-b2cd-4d06-8f9a-801eb22925ee",
           "error": "URLError"
         },
         {
-          "publication_id": "0c21e3e6-4222-4678-b72a-659c37c34908",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "fd510695-6f2e-4888-b30b-f06cea586725",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "95dd082a-4b7c-4b9c-bf93-b313ed99448e",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "35ddbf53-84d7-4f46-9030-272b6b52570f",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "34b84774-db4d-4818-8cb2-fb4681dda679",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "63f7db0e-a6f5-40cd-a7d4-64eff90aed2b",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "c9824f94-3c35-484c-87e1-e02c5ffa424a",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "b9f6fde2-feca-4452-accb-1e48a1667ea1",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "5c96c928-cfd4-4e82-a4bc-7e0e9908f623",
+          "publication_id": "84c8d6ed-fcfc-4147-86d8-76b412e6ff9a",
           "error": "URLError"
         }
       ],
@@ -184,7 +144,7 @@
     "DE_BLB: URLError: <urlopen error timed out>",
     "DE_AACHEN: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   ],
-  "new_items_fetched": 393,
+  "new_items_fetched": 389,
   "active_count": 61,
   "history_count": 673,
   "project_count": 531,
