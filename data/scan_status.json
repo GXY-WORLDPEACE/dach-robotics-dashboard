@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-27T11:28:54.947356+00:00",
+  "scanned_at": "2026-12-27T21:08:37.145080+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -23,22 +23,17 @@
       "accepted_notices": 0,
       "note": "当前公开列表；发布时间如未公开则留空"
     },
-    "USP": {
+    "BKMS": {
       "status": "connected",
-      "endpoint": "https://ausschreibungen.usp.gv.at/at.gv.bmdw.eproc-p/public/tenderlist",
-      "search_terms": [
-        "robot",
-        "cobot",
-        "manipulator",
-        "automatisierung",
-        "automation"
+      "endpoint": "https://oeffentlichevergabe.de/api/notice-exports",
+      "months": [
+        "2026-11",
+        "2026-12"
       ],
-      "window_start": "2026-09-28",
-      "scanned_hits": 68,
-      "unique_detail_pages": 18,
-      "accepted_notices": 18,
-      "detail_errors": [],
-      "scope": "USP 公开汇总最近 90 天；以各发布单位申报内容为准，非未公开采购"
+      "scanned_notices": 38471,
+      "accepted_notices": 230,
+      "license": "CC0",
+      "export_available_through": "previous day Europe/Berlin"
     },
     "DE_NRW": {
       "status": "connected",
@@ -58,14 +53,22 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
     },
-    "TENDERNED": {
+    "USP": {
       "status": "connected",
-      "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
+      "endpoint": "https://ausschreibungen.usp.gv.at/at.gv.bmdw.eproc-p/public/tenderlist",
+      "search_terms": [
+        "robot",
+        "cobot",
+        "manipulator",
+        "automatisierung",
+        "automation"
+      ],
       "window_start": "2026-09-28",
-      "scanned_notices": 7394,
-      "accepted_notices": 69,
-      "license": "CC0",
-      "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
+      "scanned_hits": 68,
+      "unique_detail_pages": 18,
+      "accepted_notices": 18,
+      "detail_errors": [],
+      "scope": "USP 公开汇总最近 90 天；以各发布单位申报内容为准，非未公开采购"
     },
     "DE_WESTFALEN": {
       "status": "connected",
@@ -85,15 +88,20 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw"
     },
+    "TENDERNED": {
+      "status": "connected",
+      "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
+      "window_start": "2026-09-28",
+      "scanned_notices": 7394,
+      "accepted_notices": 69,
+      "license": "CC0",
+      "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
+    },
     "DE_BLB": {
       "status": "error",
       "note": "保留上次成功数据，可能陈旧"
     },
     "DE_AACHEN": {
-      "status": "error",
-      "note": "保留上次成功数据，可能陈旧"
-    },
-    "BKMS": {
       "status": "error",
       "note": "保留上次成功数据，可能陈旧"
     },
@@ -123,19 +131,39 @@
           "error": "URLError"
         },
         {
+          "publication_id": "ae5ff303-34b7-4512-9f0e-c4a0d23134db",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "8abb90be-7ba7-4de5-bf5d-c1bd16377167",
+          "error": "URLError"
+        },
+        {
           "publication_id": "413cb277-a591-4763-a2f2-20c9f5ddde67",
           "error": "URLError"
         },
         {
-          "publication_id": "957899cb-c4a3-471e-bdf1-683d94cfc580",
+          "publication_id": "360a9e35-5592-4083-af24-369f87bac9cd",
           "error": "URLError"
         },
         {
-          "publication_id": "193294ad-d54b-4f5a-9ec7-2ed681704ca0",
+          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "f9d19b60-9d3a-4066-904c-e4b817a744b2",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
           "error": "URLError"
         },
         {
           "publication_id": "5c96c928-cfd4-4e82-a4bc-7e0e9908f623",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "b30a9403-76dd-473c-a525-aaeb77e6c8ee",
           "error": "URLError"
         }
       ],
@@ -146,10 +174,9 @@
   },
   "errors": [
     "DE_BLB: URLError: <urlopen error timed out>",
-    "DE_AACHEN: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "BKMS: URLError: <urlopen error timed out>"
+    "DE_AACHEN: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   ],
-  "new_items_fetched": 157,
+  "new_items_fetched": 387,
   "active_count": 61,
   "history_count": 673,
   "project_count": 531,
@@ -160,7 +187,7 @@
     "unknown": 12
   },
   "education_active_count": 14,
-  "feeds_enabled": 9,
+  "feeds_enabled": 10,
   "country_counts": {
     "DE": 47,
     "NL": 8,

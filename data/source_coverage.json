@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T11:28:54.947356+00:00",
+  "checked_at": "2026-12-27T21:08:37.145080+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -14,6 +14,7 @@
         "DE_WESTFALEN",
         "DE_KOELN",
         "TED",
+        "BKMS",
         "DFG"
       ],
       "gaps": [
@@ -191,8 +192,16 @@
       "country": "DE",
       "enabled": true,
       "scope": "上月及本月，截止前一日，国家级已申报公告",
-      "status": "error",
-      "note": "保留上次成功数据，可能陈旧"
+      "status": "connected",
+      "endpoint": "https://oeffentlichevergabe.de/api/notice-exports",
+      "months": [
+        "2026-11",
+        "2026-12"
+      ],
+      "scanned_notices": 38471,
+      "accepted_notices": 230,
+      "license": "CC0",
+      "export_available_through": "previous day Europe/Berlin"
     },
     {
       "id": "DFG",
@@ -237,19 +246,39 @@
           "error": "URLError"
         },
         {
+          "publication_id": "ae5ff303-34b7-4512-9f0e-c4a0d23134db",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "8abb90be-7ba7-4de5-bf5d-c1bd16377167",
+          "error": "URLError"
+        },
+        {
           "publication_id": "413cb277-a591-4763-a2f2-20c9f5ddde67",
           "error": "URLError"
         },
         {
-          "publication_id": "957899cb-c4a3-471e-bdf1-683d94cfc580",
+          "publication_id": "360a9e35-5592-4083-af24-369f87bac9cd",
           "error": "URLError"
         },
         {
-          "publication_id": "193294ad-d54b-4f5a-9ec7-2ed681704ca0",
+          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "f9d19b60-9d3a-4066-904c-e4b817a744b2",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
           "error": "URLError"
         },
         {
           "publication_id": "5c96c928-cfd4-4e82-a4bc-7e0e9908f623",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "b30a9403-76dd-473c-a525-aaeb77e6c8ee",
           "error": "URLError"
         }
       ],
