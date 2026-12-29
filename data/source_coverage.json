@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T13:10:28.791490+00:00",
+  "checked_at": "2026-12-29T22:29:37.223886+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -99,7 +99,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 847,
+      "scanned_notices": 840,
       "accepted_notices": 3,
       "unsupported_schema_notices": 0
     },
@@ -138,7 +138,7 @@
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
       "documentation": "https://data.gov.de/suche/daten/ausschreibungen-vergabemarktplatz-nrw",
       "status": "connected",
-      "scanned_notices": 1056,
+      "scanned_notices": 1054,
       "accepted_notices": 4,
       "unsupported_schema_notices": 0
     },
@@ -239,26 +239,14 @@
       ],
       "scanned_hits": 118,
       "unique_publications": 95,
-      "accepted_notices": 29,
+      "accepted_notices": 28,
       "detail_errors": [
         {
-          "publication_id": "282632f7-b227-4d45-a3ee-e3633ab6b603",
+          "publication_id": "3fb4da60-b10d-42d9-be45-849b4946335f",
           "error": "URLError"
         },
         {
-          "publication_id": "e7f2c706-775b-4512-9ba6-4bb8ec1a7817",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "87791d29-3d9f-4618-b53e-b81f0a632bee",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "34b84774-db4d-4818-8cb2-fb4681dda679",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "b9f6fde2-feca-4452-accb-1e48a1667ea1",
+          "publication_id": "2df6d708-884d-4fe4-ae57-39eb9cb1e2f5",
           "error": "URLError"
         }
       ],
@@ -295,7 +283,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-30",
-      "scanned_notices": 7320,
+      "scanned_notices": 7321,
       "accepted_notices": 69,
       "license": "CC0"
     },
