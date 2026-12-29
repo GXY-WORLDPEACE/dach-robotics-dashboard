@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T00:48:47.114174+00:00",
+  "checked_at": "2026-12-29T13:10:28.791490+00:00",
   "coverage_complete": false,
   "coverage_claim": "部分覆盖；不代表已覆盖全部地方平台或未公开采购",
   "countries": [
@@ -211,7 +211,7 @@
       "scope": "DFG 当前公开列表及截止核验",
       "status": "connected",
       "endpoint": "https://bieterportal.dfg.de/?l=1",
-      "scanned_rows": 9,
+      "scanned_rows": 8,
       "accepted_notices": 0,
       "note": "当前公开列表；发布时间如未公开则留空"
     },
@@ -242,35 +242,7 @@
       "accepted_notices": 29,
       "detail_errors": [
         {
-          "publication_id": "4db2f55d-64ce-4223-8a43-2e785416b74f",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "2c98eb1b-1426-4c7f-937e-bba708a2b697",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "d3879314-d01e-4862-b512-2101dca0083f",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "360a9e35-5592-4083-af24-369f87bac9cd",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "37b08a08-e181-48e3-8561-a2708d55bac2",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "193294ad-d54b-4f5a-9ec7-2ed681704ca0",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "76ac0792-b2ac-4d60-aed7-124ba697e5ba",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "27be1ee4-c099-4de3-bee0-171b62851f30",
+          "publication_id": "282632f7-b227-4d45-a3ee-e3633ab6b603",
           "error": "URLError"
         },
         {
@@ -282,48 +254,12 @@
           "error": "URLError"
         },
         {
-          "publication_id": "bf395566-982e-4c7f-8cfd-32f8e46deef2",
-          "error": "URLError"
-        },
-        {
           "publication_id": "34b84774-db4d-4818-8cb2-fb4681dda679",
           "error": "URLError"
         },
         {
-          "publication_id": "63f7db0e-a6f5-40cd-a7d4-64eff90aed2b",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "f90453d4-0b06-443f-82b0-1fac3599a352",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "1eb99e5a-94e5-47e7-9326-afd0a46bc03d",
-          "error": "TimeoutError"
-        },
-        {
           "publication_id": "b9f6fde2-feca-4452-accb-1e48a1667ea1",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "24ac61ce-b783-426d-9c5f-bea946f9ca08",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "f9d19b60-9d3a-4066-904c-e4b817a744b2",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "6b1b33bd-04aa-4431-9792-5767e94f3247",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "5c96c928-cfd4-4e82-a4bc-7e0e9908f623",
-          "error": "TimeoutError"
-        },
-        {
-          "publication_id": "b30a9403-76dd-473c-a525-aaeb77e6c8ee",
-          "error": "TimeoutError"
+          "error": "URLError"
         }
       ],
       "detail_time_budget_seconds": 600,
@@ -359,8 +295,8 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-09-30",
-      "scanned_notices": 7277,
-      "accepted_notices": 68,
+      "scanned_notices": 7320,
+      "accepted_notices": 69,
       "license": "CC0"
     },
     {
