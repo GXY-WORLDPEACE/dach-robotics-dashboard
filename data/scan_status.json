@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2027-01-01T13:15:48.669155+00:00",
+  "scanned_at": "2027-01-01T22:28:56.473519+00:00",
   "sources": {
     "DE_RHEINLAND": {
       "status": "blocked",
@@ -38,7 +38,7 @@
     "DE_NRW": {
       "status": "connected",
       "endpoint": "https://www.evergabe.nrw.de/VMPSatellite/opendata?id=0bb4c8bc-514f-49bf-a490-d93103c377f0",
-      "scanned_notices": 1256,
+      "scanned_notices": 1239,
       "accepted_notices": 17,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -47,7 +47,7 @@
     "DE_RUHR": {
       "status": "connected",
       "endpoint": "https://www.vergabe.metropoleruhr.de/VMPSatellite/opendata?id=4985b1a5-d2e8-4611-a4c6-20694a130bb3",
-      "scanned_notices": 826,
+      "scanned_notices": 824,
       "accepted_notices": 3,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -73,7 +73,7 @@
     "DE_WESTFALEN": {
       "status": "connected",
       "endpoint": "https://www.vergabe-westfalen.de/VMPSatellite/opendata?id=d5a5e23b-5059-4a2d-9c2f-409de53790f6",
-      "scanned_notices": 1038,
+      "scanned_notices": 1023,
       "accepted_notices": 4,
       "unsupported_schema_notices": 0,
       "scope": "该平台公开导出的州／市采购公告；非该地区全部采购",
@@ -87,7 +87,7 @@
       "status": "connected",
       "endpoint": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties",
       "window_start": "2026-10-03",
-      "scanned_notices": 7089,
+      "scanned_notices": 7098,
       "accepted_notices": 69,
       "license": "CC0",
       "scope": "公开 TNS 最近 90 天；不等于所有未公开或历史采购"
@@ -122,23 +122,27 @@
       "accepted_notices": 25,
       "detail_errors": [
         {
+          "publication_id": "d12f908c-88e0-4fcf-8d0d-8c574ff73da1",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "b15df4cd-d7f6-4e31-bcce-a3c51fa42035",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "57095582-2e8b-4959-90a7-e90ffbf6826f",
+          "error": "URLError"
+        },
+        {
+          "publication_id": "cff1f746-0df1-433e-afd2-2b4cbb2c41d3",
+          "error": "URLError"
+        },
+        {
           "publication_id": "1b54a88a-6058-4663-9b85-75d7b772978c",
           "error": "URLError"
         },
         {
-          "publication_id": "2eb2ba4f-c30f-46c9-abc7-6a4b8ce32ee8",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "3fbf1357-740a-4732-a651-24df37ff9302",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "a88a6c55-71bd-4c7a-8bfd-0bdc30a00d36",
-          "error": "URLError"
-        },
-        {
-          "publication_id": "b1f72088-9661-4174-bb8e-47acee9c5897",
+          "publication_id": "1fe48e59-e6f5-4fd1-8176-017403bc8c67",
           "error": "URLError"
         }
       ],
